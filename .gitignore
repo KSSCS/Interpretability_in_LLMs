@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 configs/*.bak
+run/figures.py
+run/paper_figures.py
+figures/
