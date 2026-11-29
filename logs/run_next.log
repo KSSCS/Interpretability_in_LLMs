@@ -1,0 +1,7 @@
+nohup: ignoring input
+backed up results -> results_backup_1117_1547
+[15:47] robustness start (log: logs/robustness.log)
+[17:07] robustness FAILED (see logs/robustness.log)
+[17:07] scale test start (log: logs/scale.log)
+[22:10] scale OK
+[22:10] all done

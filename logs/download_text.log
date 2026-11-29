@@ -1,0 +1,11 @@
+nohup: ignoring input
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+downloading HuggingFaceFW/fineweb-edu (sample-10BT) -> /mnt/bhoonidhi_rd/norm/text_fineweb
+  part    1 | 50,000 docs | 52M tokens | 2.24M tok/s
+  part    2 | 100,000 docs | 104M tokens | 2.65M tok/s
+  part    3 | 150,000 docs | 154M tokens | 2.95M tok/s
+  part    4 | 200,000 docs | 204M tokens | 3.15M tok/s
+  part    5 | 250,000 docs | 255M tokens | 3.10M tok/s
+  part    6 | 300,000 docs | 305M tokens | 3.21M tok/s
+  part    7 | 350,000 docs | 356M tokens | 3.23M tok/s
+done: 356,463,320 tokens in 7 parts under /mnt/bhoonidhi_rd/norm/text_fineweb

@@ -1,0 +1,147 @@
+nohup: ignoring input
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 10730.29it/s]
+/home/karan/miniconda3/envs/rtv4/lib/python3.10/site-packages/huggingface_hub/file_download.py:129: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in /mnt/bhoonidhi_rd/norm/hf_cache/models--google--gemma-scope-2-4b-pt. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+  warnings.warn(message)
+model /home/karan/Documents/Models/gemma3-4b | layers 34 | d 2560 | study layers [9, 17]
+activation check: max |h| 98304 | non-finite values 0
+sentences: 456 | activations (456, 34, 2560) | 8.5 GB peak
+
+== 0. task check (unpatched accuracy over the language's own candidate words)
+  weekday  en: accuracy 1.00 | tokens/word 1.0
+  weekday  fr: accuracy 1.00 | tokens/word 1.0
+  weekday  de: accuracy 1.00 | tokens/word 1.0
+  weekday  es: accuracy 1.00 | tokens/word 1.0
+  month    en: accuracy 1.00 | tokens/word 1.0
+  month    fr: accuracy 0.67 | tokens/word 1.0
+  month    de: accuracy 1.00 | tokens/word 1.0
+  month    es: accuracy 1.00 | tokens/word 1.0
+wrote /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b_L9_17/task_check.csv
+
+== 1. geometry across layers
+  weekday: best EN->X centred probe transfer 1.00 (fr, layer 0); chance 0.14
+  month: best EN->X centred probe transfer 1.00 (fr, layer 0); chance 0.08
+wrote /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b_L9_17/geometry_layers.csv
+
+== 2. cross-lingual patching
+  weekday L9 full               value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 1.00 1.00 1.00
+     fr: 1.00 1.00 1.00 1.00
+     de: 1.00 1.00 1.00 1.00
+     es: 1.00 1.00 1.00 1.00
+  weekday L9 subspace_base_lang value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 0.88 0.81 0.81 0.86
+     fr: 0.76 1.00 0.83 0.86
+     de: 0.90 0.86 1.00 0.93
+     es: 0.76 0.86 0.81 0.93
+  weekday L17 full               value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 1.00 1.00 1.00
+     fr: 1.00 1.00 1.00 1.00
+     de: 1.00 1.00 1.00 1.00
+     es: 1.00 1.00 1.00 1.00
+  weekday L17 subspace_base_lang value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 0.83 0.74 0.45 0.74
+     fr: 0.60 0.81 0.57 0.88
+     de: 0.48 0.60 0.90 0.52
+     es: 0.64 0.74 0.43 1.00
+  month L9 full               value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 1.00 1.00 1.00
+     fr: 0.76 0.65 0.86 0.69
+     de: 1.00 0.94 1.00 0.96
+     es: 1.00 1.00 1.00 1.00
+  month L9 subspace_base_lang value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 0.99 0.88 0.96
+     fr: 0.62 0.60 0.60 0.56
+     de: 0.81 0.75 0.99 0.81
+     es: 0.93 0.96 0.89 0.99
+  month L17 full               value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 1.00 1.00 1.00
+     fr: 0.71 0.64 0.72 0.68
+     de: 1.00 0.92 1.00 0.92
+     es: 1.00 1.00 1.00 1.00
+  month L17 subspace_base_lang value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 0.97 0.89 0.67 0.67
+     fr: 0.46 0.64 0.51 0.35
+     de: 0.62 0.57 0.74 0.67
+     es: 0.40 0.35 0.47 0.90
+wrote /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b_L9_17/patching.csv
+
+== 3. cross-lingual steering (spline fitted on language F, applied to language T)
+  weekday L9 en <- spline(en): success 1.00 coverage 0.86 monotonic 1.00
+  weekday L9 fr <- spline(fr): success 1.00 coverage 0.75 monotonic 1.00
+  weekday L9 fr <- spline(en): success 0.86 coverage 0.86 monotonic 1.00
+  weekday L9 de <- spline(de): success 0.93 coverage 0.86 monotonic 1.00
+  weekday L9 de <- spline(en): success 0.79 coverage 0.86 monotonic 1.00
+  weekday L9 es <- spline(es): success 1.00 coverage 0.86 monotonic 1.00
+  weekday L9 es <- spline(en): success 0.93 coverage 0.79 monotonic 1.00
+  weekday L17 en <- spline(en): success 1.00 coverage 0.86 monotonic 1.00
+  weekday L17 fr <- spline(fr): success 0.93 coverage 0.82 monotonic 1.00
+  weekday L17 fr <- spline(en): success 0.86 coverage 0.86 monotonic 1.00
+  weekday L17 de <- spline(de): success 0.93 coverage 0.86 monotonic 1.00
+  weekday L17 de <- spline(en): success 0.71 coverage 0.86 monotonic 1.00
+  weekday L17 es <- spline(es): success 1.00 coverage 0.71 monotonic 1.00
+  weekday L17 es <- spline(en): success 0.86 coverage 0.89 monotonic 1.00
+  month L9 en <- spline(en): success 0.79 coverage 0.62 monotonic 1.00
+  month L9 fr <- spline(fr): success 0.46 coverage 0.55 monotonic 0.95
+  month L9 fr <- spline(en): success 0.46 coverage 0.56 monotonic 0.94
+  month L9 de <- spline(de): success 0.46 coverage 0.57 monotonic 1.00
+  month L9 de <- spline(en): success 0.62 coverage 0.64 monotonic 1.00
+  month L9 es <- spline(es): success 0.58 coverage 0.56 monotonic 1.00
+  month L9 es <- spline(en): success 0.62 coverage 0.57 monotonic 1.00
+  month L17 en <- spline(en): success 0.71 coverage 0.48 monotonic 0.97
+  month L17 fr <- spline(fr): success 0.38 coverage 0.41 monotonic 0.94
+  month L17 fr <- spline(en): success 0.46 coverage 0.42 monotonic 0.92
+  month L17 de <- spline(de): success 0.54 coverage 0.52 monotonic 0.99
+  month L17 de <- spline(en): success 0.62 coverage 0.59 monotonic 0.99
+  month L17 es <- spline(es): success 0.50 coverage 0.47 monotonic 0.99
+  month L17 es <- spline(en): success 0.58 coverage 0.43 monotonic 0.98
+wrote /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b_L9_17/steering.csv
+[GemmaScope2] using google/gemma-scope-2-4b-pt
+[GemmaScope2] google/gemma-scope-2-4b-pt layer_9_width_16k_l0_medium: params [('b_dec', (2560,)), ('b_enc', (16384,)), ('threshold', (16384,)), ('w_dec', (16384, 2560)), ('w_enc', (2560, 16384))]
+[GemmaScope2] config: {'hf_hook_point_in': 'model.layers.9.output', 'hf_hook_point_out': 'model.layers.9.output', 'width': 16384, 'model_name': 'google/gemma-3-4b-pt', 'architecture': 'jump_relu', 'l0': 53, 'affine_connection': False, 'type': 'sae'}
+[GemmaScope2] google/gemma-scope-2-4b-pt layer_17_width_16k_l0_medium: params [('b_dec', (2560,)), ('b_enc', (16384,)), ('threshold', (16384,)), ('w_dec', (16384, 2560)), ('w_enc', (2560, 16384))]
+[GemmaScope2] config: {'hf_hook_point_in': 'model.layers.17.output', 'hf_hook_point_out': 'model.layers.17.output', 'width': 16384, 'model_name': 'google/gemma-3-4b-pt', 'architecture': 'jump_relu', 'l0': 60, 'affine_connection': False, 'type': 'sae'}
+[GemmaScope2] google/gemma-scope-2-4b-pt layer_9_width_65k_l0_medium: params [('b_dec', (2560,)), ('b_enc', (65536,)), ('threshold', (65536,)), ('w_dec', (65536, 2560)), ('w_enc', (2560, 65536))]
+[GemmaScope2] config: {'hf_hook_point_in': 'model.layers.9.output', 'hf_hook_point_out': 'model.layers.9.output', 'width': 65536, 'model_name': 'google/gemma-3-4b-pt', 'architecture': 'jump_relu', 'l0': 53, 'affine_connection': False, 'type': 'sae'}
+[GemmaScope2] google/gemma-scope-2-4b-pt layer_17_width_65k_l0_medium: params [('b_dec', (2560,)), ('b_enc', (65536,)), ('threshold', (65536,)), ('w_dec', (65536, 2560)), ('w_enc', (2560, 65536))]
+[GemmaScope2] config: {'hf_hook_point_in': 'model.layers.17.output', 'hf_hook_point_out': 'model.layers.17.output', 'width': 65536, 'model_name': 'google/gemma-3-4b-pt', 'architecture': 'jump_relu', 'l0': 60, 'affine_connection': False, 'type': 'sae'}
+
+== 4. SAE atoms across languages
+  [self-test] gemmascope2_L9_16k_medium: FVU 0.165, L0 59
+  gemmascope2_L9_16k_medium          L9 weekday  en: EN atom fires same value 0.98 / other 0.00 | same atom 1.00 | capture EN-atoms 0.15 own 0.15
+  gemmascope2_L9_16k_medium          L9 weekday  fr: EN atom fires same value 0.76 / other 0.17 | same atom 0.29 | capture EN-atoms 0.15 own 0.14
+  gemmascope2_L9_16k_medium          L9 weekday  de: EN atom fires same value 0.79 / other 0.14 | same atom 0.29 | capture EN-atoms 0.12 own 0.13
+  gemmascope2_L9_16k_medium          L9 weekday  es: EN atom fires same value 0.67 / other 0.14 | same atom 0.43 | capture EN-atoms 0.13 own 0.13
+  gemmascope2_L9_16k_medium          L9 month    en: EN atom fires same value 1.00 / other 0.00 | same atom 1.00 | capture EN-atoms 0.17 own 0.17
+  gemmascope2_L9_16k_medium          L9 month    fr: EN atom fires same value 0.93 / other 0.15 | same atom 0.58 | capture EN-atoms 0.16 own 0.21
+  gemmascope2_L9_16k_medium          L9 month    de: EN atom fires same value 0.92 / other 0.07 | same atom 0.67 | capture EN-atoms 0.20 own 0.20
+  gemmascope2_L9_16k_medium          L9 month    es: EN atom fires same value 0.96 / other 0.15 | same atom 0.67 | capture EN-atoms 0.19 own 0.20
+  [self-test] gemmascope2_L17_16k_medium: FVU 0.190, L0 56
+  gemmascope2_L17_16k_medium         L17 weekday  en: EN atom fires same value 0.93 / other 0.10 | same atom 1.00 | capture EN-atoms 0.10 own 0.10
+  gemmascope2_L17_16k_medium         L17 weekday  fr: EN atom fires same value 0.74 / other 0.21 | same atom 0.29 | capture EN-atoms 0.06 own 0.10
+  gemmascope2_L17_16k_medium         L17 weekday  de: EN atom fires same value 0.76 / other 0.14 | same atom 0.29 | capture EN-atoms 0.07 own 0.17
+  gemmascope2_L17_16k_medium         L17 weekday  es: EN atom fires same value 0.81 / other 0.33 | same atom 0.29 | capture EN-atoms 0.10 own 0.09
+  gemmascope2_L17_16k_medium         L17 month    en: EN atom fires same value 0.92 / other 0.08 | same atom 1.00 | capture EN-atoms 0.31 own 0.31
+  gemmascope2_L17_16k_medium         L17 month    fr: EN atom fires same value 0.90 / other 0.17 | same atom 0.42 | capture EN-atoms 0.20 own 0.17
+  gemmascope2_L17_16k_medium         L17 month    de: EN atom fires same value 0.86 / other 0.18 | same atom 0.25 | capture EN-atoms 0.24 own 0.25
+  gemmascope2_L17_16k_medium         L17 month    es: EN atom fires same value 0.89 / other 0.19 | same atom 0.42 | capture EN-atoms 0.20 own 0.26
+  [self-test] gemmascope2_L9_65k_medium: FVU 0.141, L0 57
+  gemmascope2_L9_65k_medium          L9 weekday  en: EN atom fires same value 1.00 / other 0.00 | same atom 1.00 | capture EN-atoms 0.19 own 0.19
+  gemmascope2_L9_65k_medium          L9 weekday  fr: EN atom fires same value 0.83 / other 0.29 | same atom 0.43 | capture EN-atoms 0.16 own 0.15
+  gemmascope2_L9_65k_medium          L9 weekday  de: EN atom fires same value 0.86 / other 0.26 | same atom 0.43 | capture EN-atoms 0.18 own 0.25
+  gemmascope2_L9_65k_medium          L9 weekday  es: EN atom fires same value 0.93 / other 0.19 | same atom 0.29 | capture EN-atoms 0.18 own 0.17
+  gemmascope2_L9_65k_medium          L9 month    en: EN atom fires same value 1.00 / other 0.01 | same atom 1.00 | capture EN-atoms 0.33 own 0.33
+  gemmascope2_L9_65k_medium          L9 month    fr: EN atom fires same value 1.00 / other 0.03 | same atom 0.67 | capture EN-atoms 0.28 own 0.19
+  gemmascope2_L9_65k_medium          L9 month    de: EN atom fires same value 1.00 / other 0.03 | same atom 0.83 | capture EN-atoms 0.28 own 0.29
+  gemmascope2_L9_65k_medium          L9 month    es: EN atom fires same value 1.00 / other 0.03 | same atom 0.83 | capture EN-atoms 0.29 own 0.29
+  [self-test] gemmascope2_L17_65k_medium: FVU 0.181, L0 53
+  gemmascope2_L17_65k_medium         L17 weekday  en: EN atom fires same value 0.98 / other 0.10 | same atom 1.00 | capture EN-atoms 0.11 own 0.11
+  gemmascope2_L17_65k_medium         L17 weekday  fr: EN atom fires same value 0.86 / other 0.33 | same atom 0.00 | capture EN-atoms 0.09 own 0.09
+  gemmascope2_L17_65k_medium         L17 weekday  de: EN atom fires same value 0.69 / other 0.29 | same atom 0.29 | capture EN-atoms 0.11 own 0.16
+  gemmascope2_L17_65k_medium         L17 weekday  es: EN atom fires same value 0.93 / other 0.21 | same atom 0.14 | capture EN-atoms 0.13 own 0.12
+  gemmascope2_L17_65k_medium         L17 month    en: EN atom fires same value 0.99 / other 0.04 | same atom 1.00 | capture EN-atoms 0.38 own 0.38
+  gemmascope2_L17_65k_medium         L17 month    fr: EN atom fires same value 0.99 / other 0.15 | same atom 0.58 | capture EN-atoms 0.24 own 0.21
+  gemmascope2_L17_65k_medium         L17 month    de: EN atom fires same value 0.96 / other 0.06 | same atom 0.75 | capture EN-atoms 0.28 own 0.27
+  gemmascope2_L17_65k_medium         L17 month    es: EN atom fires same value 1.00 / other 0.15 | same atom 0.67 | capture EN-atoms 0.24 own 0.23
+wrote /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b_L9_17/sae_atoms.csv
+
+done. results in /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b_L9_17 | 13.2 GB peak

@@ -1,0 +1,55 @@
+model_path: smoke/tiny_gemma2
+device: cpu
+model_dtype: float32
+seed: 0
+
+paths:
+  data: smoke/data
+  runs: smoke/runs
+  results: smoke/results
+
+benchmark:
+  batch_size: 64
+  test_template_frac: 0.25
+  n_fill: {weekday: 2, month: 1, year: 1, hue: 2, number: 1, plural: 4}
+
+layer: 2
+
+data:
+  type: local
+  path: smoke/local_text
+  text_field: text
+  holdout_mod: 20
+
+cache:
+  n_tokens: 60000
+  eval_tokens: 8000
+  shard_tokens: 20000
+  ctx_len: 64
+  batch_size: 32
+  outlier_ratio: 10.0
+  eval_seqs: 16
+
+train:
+  total_dims: 192
+  active_dims: 8
+  tokens: 150000
+  batch_size: 512
+  amp: none
+  gpu_buffer_tokens: 40000
+  buffer_refresh_every: 20
+  lr: 0.001
+  warmup_steps: 20
+  decay_frac: 0.2
+  aux_coef: 0.03125
+  dead_steps: 50
+  log_every: 50
+  grouplasso_lambda_init: 0.001
+  grouplasso_adapt: 0.01
+  calib_warmup: 20
+  antilock_pr: 1.25
+  antilock_max_moves: 16
+
+eval:
+  ce_batch_size: 8
+  max_units_greedy: 16

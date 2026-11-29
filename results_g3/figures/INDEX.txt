@@ -1,0 +1,20 @@
+MADE
+  A1_layer_causal: which layers carry the concept causally (full / V-1 dims / 2 dims patch)
+  A2_dims_sweep: how many centroid dimensions the model actually uses
+  A3_reconstruction: reconstruction quality (FVU) and next-token cost (delta CE) of every featurizer
+  A4_capture_efficiency: capture efficiency eff@d (share of the PCA ceiling) per featurizer
+  A5_presence_vs_position: value entropy of each featurizer's top unit (1 = presence, low = position)
+  A6_unit_causal: causal effect of patching the featurizer's units vs the PCA ceiling
+  A7_steering_methods: steering success / intermediate coverage per method (Project B)
+  A8_patching_operators: patching effect per operator / projection (Project C)
+  A10_block_width: does widening the block (r >= causal dims) give presence AND position?
+SKIPPED
+  A9_sweep: inputs not found
+  B1_task_accuracy: inputs not found
+  B2_overlap_vs_depth: inputs not found
+  B3_circle_vs_depth: inputs not found
+  B4_patching_matrices: inputs not found
+  B5_patching_summary: inputs not found
+  B6_steering: inputs not found
+  B7_sae_atoms: inputs not found
+  B8_sae_fidelity: inputs not found

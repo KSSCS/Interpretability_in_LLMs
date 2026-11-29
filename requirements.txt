@@ -1,0 +1,9 @@
+torch>=2.2
+transformers>=4.42
+tokenizers>=0.19
+safetensors>=0.4
+numpy
+pyyaml
+tqdm
+matplotlib
+pandas

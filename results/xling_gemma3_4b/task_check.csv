@@ -1,0 +1,9 @@
+concept,lang,accuracy,first_token_unique,mean_tokens_per_word
+weekday,en,1.0,True,1.0
+weekday,fr,1.0,True,1.0
+weekday,de,1.0,True,1.0
+weekday,es,1.0,True,1.0
+month,en,1.0,True,1.0
+month,fr,0.6666666865348816,True,1.0
+month,de,1.0,True,1.0
+month,es,1.0,True,1.0

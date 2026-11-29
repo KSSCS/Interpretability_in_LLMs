@@ -1,0 +1,110 @@
+nohup: ignoring input
+[23:37] waiting for any running cross-lingual job to finish...
+[23:37] ===== gemma3_4b (/home/karan/Documents/Models/gemma3-4b)
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 9902.07it/s]
+model /home/karan/Documents/Models/gemma3-4b | layers 34 | d 2560 | study layers [8, 17]
+activation check: max |h| 98304 | non-finite values 0
+sentences: 456 | activations (456, 34, 2560) | 8.5 GB peak
+
+== 0. task check (unpatched accuracy over the language's own candidate words)
+  weekday  en: accuracy 1.00 | tokens/word 1.0
+  weekday  fr: accuracy 1.00 | tokens/word 1.0
+  weekday  de: accuracy 1.00 | tokens/word 1.0
+  weekday  es: accuracy 1.00 | tokens/word 1.0
+  month    en: accuracy 1.00 | tokens/word 1.0
+  month    fr: accuracy 0.67 | tokens/word 1.0
+  month    de: accuracy 1.00 | tokens/word 1.0
+  month    es: accuracy 1.00 | tokens/word 1.0
+wrote /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b/task_check.csv
+
+== 1. geometry across layers
+  weekday: best EN->X centred probe transfer 1.00 (fr, layer 0); chance 0.14
+  month: best EN->X centred probe transfer 1.00 (fr, layer 0); chance 0.08
+wrote /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b/geometry_layers.csv
+
+== 2. cross-lingual patching
+  weekday L8 full               value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 1.00 1.00 1.00
+     fr: 1.00 1.00 1.00 1.00
+     de: 1.00 1.00 1.00 1.00
+     es: 1.00 1.00 1.00 1.00
+  weekday L8 subspace_base_lang value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 0.86 0.88 0.90
+     fr: 0.71 1.00 0.88 1.00
+     de: 0.95 0.88 1.00 0.95
+     es: 0.95 1.00 1.00 1.00
+  weekday L17 full               value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 1.00 1.00 1.00
+     fr: 1.00 1.00 1.00 1.00
+     de: 1.00 1.00 1.00 1.00
+     es: 1.00 1.00 1.00 1.00
+  weekday L17 subspace_base_lang value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 0.83 0.74 0.45 0.74
+     fr: 0.60 0.81 0.57 0.88
+     de: 0.48 0.60 0.90 0.52
+     es: 0.64 0.74 0.43 1.00
+  month L8 full               value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 1.00 1.00 1.00
+     fr: 0.74 0.67 0.76 0.68
+     de: 1.00 0.94 1.00 0.99
+     es: 1.00 1.00 1.00 1.00
+  month L8 subspace_base_lang value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 0.96 0.74 0.92
+     fr: 0.67 0.68 0.56 0.60
+     de: 0.74 0.78 0.99 0.93
+     es: 0.96 0.92 0.99 1.00
+  month L17 full               value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 1.00 1.00 1.00 1.00
+     fr: 0.71 0.64 0.72 0.68
+     de: 1.00 0.92 1.00 0.92
+     es: 1.00 1.00 1.00 1.00
+  month L17 subspace_base_lang value_flip (rows=base lang, cols=source lang en fr de es):
+     en: 0.97 0.89 0.67 0.67
+     fr: 0.46 0.64 0.51 0.35
+     de: 0.62 0.57 0.74 0.67
+     es: 0.40 0.35 0.47 0.90
+wrote /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b/patching.csv
+
+== 3. cross-lingual steering (spline fitted on language F, applied to language T)
+  weekday L8 en <- spline(en): success 1.00 coverage 0.93 monotonic 1.00
+  weekday L8 fr <- spline(fr): success 0.86 coverage 0.82 monotonic 1.00
+  weekday L8 fr <- spline(en): success 0.93 coverage 0.82 monotonic 1.00
+  weekday L8 de <- spline(de): success 0.93 coverage 0.86 monotonic 1.00
+  weekday L8 de <- spline(en): success 0.86 coverage 0.86 monotonic 1.00
+  weekday L8 es <- spline(es): success 1.00 coverage 0.86 monotonic 1.00
+  weekday L8 es <- spline(en): success 1.00 coverage 0.82 monotonic 1.00
+  weekday L17 en <- spline(en): success 1.00 coverage 0.86 monotonic 1.00
+  weekday L17 fr <- spline(fr): success 0.93 coverage 0.82 monotonic 1.00
+  weekday L17 fr <- spline(en): success 0.86 coverage 0.86 monotonic 1.00
+  weekday L17 de <- spline(de): success 0.93 coverage 0.86 monotonic 1.00
+  weekday L17 de <- spline(en): success 0.71 coverage 0.86 monotonic 1.00
+  weekday L17 es <- spline(es): success 1.00 coverage 0.71 monotonic 1.00
+  weekday L17 es <- spline(en): success 0.86 coverage 0.89 monotonic 1.00
+  month L8 en <- spline(en): success 0.71 coverage 0.61 monotonic 1.00
+  month L8 fr <- spline(fr): success 0.38 coverage 0.44 monotonic 0.94
+  month L8 fr <- spline(en): success 0.46 coverage 0.50 monotonic 0.94
+  month L8 de <- spline(de): success 0.50 coverage 0.50 monotonic 0.99
+  month L8 de <- spline(en): success 0.67 coverage 0.68 monotonic 1.00
+  month L8 es <- spline(es): success 0.58 coverage 0.55 monotonic 1.00
+  month L8 es <- spline(en): success 0.62 coverage 0.55 monotonic 1.00
+  month L17 en <- spline(en): success 0.71 coverage 0.48 monotonic 0.97
+  month L17 fr <- spline(fr): success 0.38 coverage 0.41 monotonic 0.94
+  month L17 fr <- spline(en): success 0.46 coverage 0.42 monotonic 0.92
+  month L17 de <- spline(de): success 0.54 coverage 0.52 monotonic 0.99
+  month L17 de <- spline(en): success 0.62 coverage 0.59 monotonic 0.99
+  month L17 es <- spline(es): success 0.50 coverage 0.47 monotonic 0.99
+  month L17 es <- spline(en): success 0.58 coverage 0.43 monotonic 0.98
+wrote /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b/steering.csv
+[GemmaScope2] using google/gemma-scope-2-4b-pt
+[GemmaScope2] google/gemma-scope-2-4b-pt layer_8_width_16k_l0_small: params [('seq_ids', (16384, 1000)), ('feature_frequencies', (16384,)), ('activations', (16384, 1000)), ('bottom_logits', (16384, 10)), ('logit_effects', (16384, 1000)), ('top_logits', (16384, 10)), ('bottom_tokens', (16384, 10)), ('positions', (16384, 1000)), ('tokens', (392802, 256)), ('top_tokens', (16384, 10))]
+[GemmaScope2] config keys: ['affine_connection', 'architecture', 'hf_hook_point_in', 'hf_hook_point_out', 'l0', 'model_name', 'type', 'width']
+[skip] Gemma Scope 2 google/gemma-scope-2-4b-pt L8 16k/medium: "could not identify encoder/decoder weights among ['seq_ids', 'feature_frequencies', 'activations', 'bottom_logits', 'logit_effects', 'top_logits', 'bottom_tokens', 'positions', 'tokens', 'top_tokens']"
+[GemmaScope2] google/gemma-scope-2-4b-pt layer_17_width_16k_l0_small: params [('seq_ids', (16384, 1000)), ('feature_frequencies', (16384,)), ('activations', (16384, 1000)), ('bottom_logits', (16384, 10)), ('logit_effects', (16384, 1000)), ('top_logits', (16384, 10)), ('bottom_tokens', (16384, 10)), ('positions', (16384, 1000)), ('tokens', (392802, 256)), ('top_tokens', (16384, 10))]
+[GemmaScope2] config keys: ['affine_connection', 'architecture', 'hf_hook_point_in', 'hf_hook_point_out', 'l0', 'model_name', 'type', 'width']
+[skip] Gemma Scope 2 google/gemma-scope-2-4b-pt L17 16k/medium: "could not identify encoder/decoder weights among ['seq_ids', 'feature_frequencies', 'activations', 'bottom_logits', 'logit_effects', 'top_logits', 'bottom_tokens', 'positions', 'tokens', 'top_tokens']"
+[skip] Gemma Scope 2 google/gemma-scope-2-4b-pt L8 64k/medium: no 64k SAE for layer 8 in google/gemma-scope-2-4b-pt; found: ['attn_out_all/layer_8_width_16k_l0_big', 'attn_out_all/layer_8_width_16k_l0_small', 'attn_out_all/layer_8_width_262k_l0_big', 'attn_out_all/layer_8_width_262k_l0_small', 'mlp_out_all/layer_8_width_16k_l0_big', 'mlp_out_all/layer_8_width_16k_l0_small', 'mlp_out_all/layer_8_width_262k_l0_big', 'mlp_out_all/layer_8_width_262k_l0_small', 'resid_post_all/layer_8_width_16k_l0_big', 'resid_post_all/layer_8_width_16k_l0_small', 'resid_post_all/layer_8_width_262k_l0_big', 'resid_post_all/layer_8_width_262k_l0_small', 'transcoder_all/layer_8_width_16k_l0_big', 'transcoder_all/layer_8_width_16k_l0_big_affine', 'transcoder_all/layer_8_width_16k_l0_small', 'transcoder_all/layer_8_width_16k_l0_small_affine', 'transcoder_all/layer_8_width_262k_l0_big', 'transcoder_all/layer_8_width_262k_l0_big_affine', 'transcoder_all/layer_8_width_262k_l0_small', 'transcoder_all/layer_8_width_262k_l0_small_affine']
+[skip] Gemma Scope 2 google/gemma-scope-2-4b-pt L17 64k/medium: no 64k SAE for layer 17 in google/gemma-scope-2-4b-pt; found: ['attn_out/layer_17_width_16k_l0_big', 'attn_out/layer_17_width_16k_l0_medium', 'attn_out/layer_17_width_16k_l0_small', 'attn_out/layer_17_width_262k_l0_big', 'attn_out/layer_17_width_262k_l0_medium', 'attn_out/layer_17_width_262k_l0_small', 'attn_out/layer_17_width_65k_l0_big', 'attn_out/layer_17_width_65k_l0_medium', 'attn_out/layer_17_width_65k_l0_small', 'attn_out_all/layer_17_width_16k_l0_big', 'attn_out_all/layer_17_width_16k_l0_small', 'attn_out_all/layer_17_width_262k_l0_big', 'attn_out_all/layer_17_width_262k_l0_small', 'mlp_out/layer_17_width_16k_l0_big', 'mlp_out/layer_17_width_16k_l0_medium', 'mlp_out/layer_17_width_16k_l0_small', 'mlp_out/layer_17_width_262k_l0_big', 'mlp_out/layer_17_width_262k_l0_medium', 'mlp_out/layer_17_width_262k_l0_small', 'mlp_out/layer_17_width_65k_l0_big']
+
+done. results in /home/karan/Documents/norm/manifold_blocks/results/xling_gemma3_4b | 10.4 GB peak
+[23:41] gemma3_4b DONE
+[23:41] XLING GEMMA3 QUEUE DONE

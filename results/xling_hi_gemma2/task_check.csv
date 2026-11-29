@@ -1,0 +1,11 @@
+concept,lang,accuracy,chance,first_token_unique,last_token_unique,mean_tokens_per_word
+weekday,en,1.0,0.14285714285714285,True,True,1.0
+weekday,fr,1.0,0.14285714285714285,True,True,1.0
+weekday,de,1.0,0.14285714285714285,True,True,1.0
+weekday,es,1.0,0.14285714285714285,True,True,1.0
+weekday,hi,0.3571428656578064,0.14285714285714285,True,False,3.2857142857142856
+month,en,0.9583333134651184,0.08333333333333333,True,True,1.0
+month,fr,0.75,0.08333333333333333,True,True,1.0
+month,de,0.9583333134651184,0.08333333333333333,True,True,1.0
+month,es,1.0,0.08333333333333333,True,True,1.0
+month,hi,0.8333333134651184,0.08333333333333333,True,False,2.5

@@ -1,0 +1,505 @@
+nohup: ignoring input
+[GPUBuffer] /mnt/bhoonidhi_rd/norm/data/acts_L13/train: 20,000,000 tokens in 10 shards; 4 on GPU (34.3 GB), streaming the rest
+training 3 featurizer(s) on identical batches: steps=12207 batch=4096 amp=bf16 device=cuda
+  L13_topk_sae_b1_w64k_s0: G=65536 sizes={1: 65536} k=64 select=relu_topk tied=False
+  L13_grassmann_b2_w64k_s0: G=32768 sizes={2: 32768} k=32 select=raw tied=True
+  L13_vanilla_b2_w64k_s0: G=32768 sizes={2: 32768} k=32 select=raw tied=False
+step      0/12207 |    7.7k tok/s | 0.533 s/step | ETA 1.8 h | 50.7 GB peak | 1s
+   L13_topk_sae_b1_w64k_s0            fvu 0.7824 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.8259 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.8262 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    100/12207 |   29.2k tok/s | 0.140 s/step | ETA 0.5 h | 50.7 GB peak | 14s
+   L13_topk_sae_b1_w64k_s0            fvu 0.7475 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.8052 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.8022 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    200/12207 |   29.6k tok/s | 0.138 s/step | ETA 0.5 h | 50.7 GB peak | 28s
+   L13_topk_sae_b1_w64k_s0            fvu 0.6900 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.7571 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.7494 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    300/12207 |   29.7k tok/s | 0.138 s/step | ETA 0.5 h | 50.7 GB peak | 42s
+   L13_topk_sae_b1_w64k_s0            fvu 0.6292 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.6863 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.6752 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    400/12207 |   29.8k tok/s | 0.137 s/step | ETA 0.5 h | 50.7 GB peak | 55s
+   L13_topk_sae_b1_w64k_s0            fvu 0.5610 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.6253 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.5848 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    500/12207 |   29.8k tok/s | 0.137 s/step | ETA 0.4 h | 50.7 GB peak | 69s
+   L13_topk_sae_b1_w64k_s0            fvu 0.4959 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.5803 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.5169 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    600/12207 |   27.7k tok/s | 0.148 s/step | ETA 0.5 h | 50.7 GB peak | 89s
+   L13_topk_sae_b1_w64k_s0            fvu 0.4577 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.5622 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.4848 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    700/12207 |   28.0k tok/s | 0.146 s/step | ETA 0.5 h | 50.7 GB peak | 103s
+   L13_topk_sae_b1_w64k_s0            fvu 0.4279 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.5403 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.4629 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    800/12207 |   28.2k tok/s | 0.145 s/step | ETA 0.5 h | 50.7 GB peak | 116s
+   L13_topk_sae_b1_w64k_s0            fvu 0.3865 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.4962 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.4268 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    900/12207 |   28.4k tok/s | 0.144 s/step | ETA 0.5 h | 50.7 GB peak | 130s
+   L13_topk_sae_b1_w64k_s0            fvu 0.3657 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.4703 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.4112 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1000/12207 |   28.6k tok/s | 0.143 s/step | ETA 0.4 h | 50.7 GB peak | 144s
+   L13_topk_sae_b1_w64k_s0            fvu 0.3586 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.4625 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.4100 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1100/12207 |   28.7k tok/s | 0.143 s/step | ETA 0.4 h | 50.7 GB peak | 157s
+   L13_topk_sae_b1_w64k_s0            fvu 0.3473 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.4477 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.4016 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1200/12207 |   27.7k tok/s | 0.148 s/step | ETA 0.5 h | 50.7 GB peak | 178s
+   L13_topk_sae_b1_w64k_s0            fvu 0.3447 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.4428 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.4023 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1300/12207 |   27.9k tok/s | 0.147 s/step | ETA 0.4 h | 50.7 GB peak | 191s
+   L13_topk_sae_b1_w64k_s0            fvu 0.3183 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.4097 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3743 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1400/12207 |   28.0k tok/s | 0.146 s/step | ETA 0.4 h | 50.7 GB peak | 205s
+   L13_topk_sae_b1_w64k_s0            fvu 0.3121 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.4009 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3695 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1500/12207 |   28.1k tok/s | 0.146 s/step | ETA 0.4 h | 50.7 GB peak | 218s
+   L13_topk_sae_b1_w64k_s0            fvu 0.3174 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.4069 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3784 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1600/12207 |   28.3k tok/s | 0.145 s/step | ETA 0.4 h | 50.7 GB peak | 232s
+   L13_topk_sae_b1_w64k_s0            fvu 0.3059 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3915 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3663 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1700/12207 |   28.4k tok/s | 0.144 s/step | ETA 0.4 h | 50.7 GB peak | 246s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2959 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3784 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3555 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1800/12207 |   28.4k tok/s | 0.144 s/step | ETA 0.4 h | 50.7 GB peak | 259s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2961 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3787 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3576 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1900/12207 |   28.5k tok/s | 0.144 s/step | ETA 0.4 h | 50.7 GB peak | 273s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2847 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3628 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3447 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2000/12207 |   28.6k tok/s | 0.143 s/step | ETA 0.4 h | 50.7 GB peak | 287s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2868 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3663 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3466 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2100/12207 |   28.6k tok/s | 0.143 s/step | ETA 0.4 h | 50.7 GB peak | 300s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2830 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3606 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3438 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2200/12207 |   28.7k tok/s | 0.143 s/step | ETA 0.4 h | 50.7 GB peak | 314s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2707 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3465 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3301 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2300/12207 |   28.8k tok/s | 0.142 s/step | ETA 0.4 h | 50.7 GB peak | 328s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2757 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3525 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3368 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2400/12207 |   28.8k tok/s | 0.142 s/step | ETA 0.4 h | 50.7 GB peak | 341s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2702 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3468 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3310 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2500/12207 |   28.9k tok/s | 0.142 s/step | ETA 0.4 h | 50.7 GB peak | 355s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2589 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3329 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3178 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2600/12207 |   28.9k tok/s | 0.142 s/step | ETA 0.4 h | 50.7 GB peak | 369s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2687 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3457 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3298 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2700/12207 |   28.9k tok/s | 0.142 s/step | ETA 0.4 h | 50.7 GB peak | 383s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2600 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3350 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3201 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2800/12207 |   29.0k tok/s | 0.141 s/step | ETA 0.4 h | 50.7 GB peak | 396s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2594 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3340 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3203 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2900/12207 |   29.0k tok/s | 0.141 s/step | ETA 0.4 h | 50.7 GB peak | 410s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2556 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3305 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3174 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3000/12207 |   29.0k tok/s | 0.141 s/step | ETA 0.4 h | 50.7 GB peak | 423s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2556 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3312 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3176 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3100/12207 |   29.1k tok/s | 0.141 s/step | ETA 0.4 h | 50.7 GB peak | 437s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2495 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3238 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3108 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3200/12207 |   29.1k tok/s | 0.141 s/step | ETA 0.4 h | 50.7 GB peak | 451s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2497 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3244 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3109 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3300/12207 |   29.1k tok/s | 0.141 s/step | ETA 0.3 h | 50.7 GB peak | 465s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2478 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3227 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3095 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3400/12207 |   29.1k tok/s | 0.141 s/step | ETA 0.3 h | 50.7 GB peak | 478s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2476 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3242 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3102 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3500/12207 |   29.2k tok/s | 0.140 s/step | ETA 0.3 h | 50.7 GB peak | 492s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2443 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3193 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3062 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3600/12207 |   29.2k tok/s | 0.140 s/step | ETA 0.3 h | 50.7 GB peak | 505s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2476 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3245 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3116 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3700/12207 |   29.2k tok/s | 0.140 s/step | ETA 0.3 h | 50.7 GB peak | 519s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2447 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3216 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3090 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3800/12207 |   29.2k tok/s | 0.140 s/step | ETA 0.3 h | 50.7 GB peak | 533s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2383 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3129 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3004 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3900/12207 |   29.2k tok/s | 0.140 s/step | ETA 0.3 h | 50.7 GB peak | 547s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2349 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3094 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2968 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4000/12207 |   29.3k tok/s | 0.140 s/step | ETA 0.3 h | 50.7 GB peak | 560s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2356 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3110 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2982 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4100/12207 |   29.3k tok/s | 0.140 s/step | ETA 0.3 h | 52.4 GB peak | 574s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2326 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3079 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2950 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4200/12207 |   29.2k tok/s | 0.140 s/step | ETA 0.3 h | 52.4 GB peak | 589s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2369 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3133 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.3013 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4300/12207 |   29.1k tok/s | 0.141 s/step | ETA 0.3 h | 52.4 GB peak | 605s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2306 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3057 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2943 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4400/12207 |   29.1k tok/s | 0.141 s/step | ETA 0.3 h | 52.4 GB peak | 620s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2290 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3025 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2912 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4500/12207 |   29.0k tok/s | 0.141 s/step | ETA 0.3 h | 52.4 GB peak | 635s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2278 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3023 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2901 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4600/12207 |   29.0k tok/s | 0.141 s/step | ETA 0.3 h | 52.4 GB peak | 651s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2281 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3034 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2917 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4700/12207 |   28.9k tok/s | 0.142 s/step | ETA 0.3 h | 52.4 GB peak | 666s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2285 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3040 | L0   32.0 ( 64.0 dims) | dead 0.001 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2922 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4800/12207 |   28.9k tok/s | 0.142 s/step | ETA 0.3 h | 52.4 GB peak | 682s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2293 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3051 | L0   32.0 ( 64.0 dims) | dead 0.001 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2933 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4900/12207 |   28.8k tok/s | 0.142 s/step | ETA 0.3 h | 52.4 GB peak | 697s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2286 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.3054 | L0   32.0 ( 64.0 dims) | dead 0.001 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2938 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5000/12207 |   28.8k tok/s | 0.142 s/step | ETA 0.3 h | 52.4 GB peak | 712s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2219 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2975 | L0   32.0 ( 64.0 dims) | dead 0.002 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2852 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5100/12207 |   28.7k tok/s | 0.143 s/step | ETA 0.3 h | 52.4 GB peak | 728s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2223 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2980 | L0   32.0 ( 64.0 dims) | dead 0.004 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2864 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5200/12207 |   28.7k tok/s | 0.143 s/step | ETA 0.3 h | 52.4 GB peak | 743s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2225 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2994 | L0   32.0 ( 64.0 dims) | dead 0.007 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2869 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5300/12207 |   28.6k tok/s | 0.143 s/step | ETA 0.3 h | 52.4 GB peak | 759s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2177 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2934 | L0   32.0 ( 64.0 dims) | dead 0.009 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2819 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5400/12207 |   28.6k tok/s | 0.143 s/step | ETA 0.3 h | 52.4 GB peak | 774s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2159 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2908 | L0   32.0 ( 64.0 dims) | dead 0.012 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2790 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5500/12207 |   28.5k tok/s | 0.144 s/step | ETA 0.3 h | 52.4 GB peak | 789s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2198 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2955 | L0   32.0 ( 64.0 dims) | dead 0.016 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2841 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5600/12207 |   28.5k tok/s | 0.144 s/step | ETA 0.3 h | 52.4 GB peak | 805s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2217 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2990 | L0   32.0 ( 64.0 dims) | dead 0.019 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2871 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5700/12207 |   28.5k tok/s | 0.144 s/step | ETA 0.3 h | 52.4 GB peak | 820s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2142 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2892 | L0   32.0 ( 64.0 dims) | dead 0.025 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2784 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5800/12207 |   28.4k tok/s | 0.144 s/step | ETA 0.3 h | 52.4 GB peak | 836s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2213 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2991 | L0   32.0 ( 64.0 dims) | dead 0.031 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2864 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5900/12207 |   28.4k tok/s | 0.144 s/step | ETA 0.3 h | 52.4 GB peak | 851s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2170 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2938 | L0   32.0 ( 64.0 dims) | dead 0.034 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2813 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6000/12207 |   28.4k tok/s | 0.144 s/step | ETA 0.2 h | 52.4 GB peak | 866s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2171 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2943 | L0   32.0 ( 64.0 dims) | dead 0.037 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2813 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6100/12207 |   28.3k tok/s | 0.145 s/step | ETA 0.2 h | 52.4 GB peak | 882s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2122 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2877 | L0   32.0 ( 64.0 dims) | dead 0.039 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2751 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6200/12207 |   28.3k tok/s | 0.145 s/step | ETA 0.2 h | 52.4 GB peak | 897s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2150 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2916 | L0   32.0 ( 64.0 dims) | dead 0.042 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2792 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6300/12207 |   28.3k tok/s | 0.145 s/step | ETA 0.2 h | 52.4 GB peak | 913s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2120 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2883 | L0   32.0 ( 64.0 dims) | dead 0.045 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2761 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6400/12207 |   28.3k tok/s | 0.145 s/step | ETA 0.2 h | 52.4 GB peak | 928s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2140 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2919 | L0   32.0 ( 64.0 dims) | dead 0.048 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2792 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6500/12207 |   28.2k tok/s | 0.145 s/step | ETA 0.2 h | 52.4 GB peak | 943s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2050 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2792 | L0   32.0 ( 64.0 dims) | dead 0.050 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2666 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6600/12207 |   28.2k tok/s | 0.145 s/step | ETA 0.2 h | 52.4 GB peak | 959s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2166 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2952 | L0   32.0 ( 64.0 dims) | dead 0.053 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2819 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6700/12207 |   28.2k tok/s | 0.145 s/step | ETA 0.2 h | 52.4 GB peak | 974s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2094 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2859 | L0   32.0 ( 64.0 dims) | dead 0.055 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2727 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6800/12207 |   28.1k tok/s | 0.146 s/step | ETA 0.2 h | 52.4 GB peak | 990s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2091 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2859 | L0   32.0 ( 64.0 dims) | dead 0.058 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2727 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6900/12207 |   28.1k tok/s | 0.146 s/step | ETA 0.2 h | 52.4 GB peak | 1005s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2146 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2942 | L0   32.0 ( 64.0 dims) | dead 0.060 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2805 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7000/12207 |   28.1k tok/s | 0.146 s/step | ETA 0.2 h | 52.4 GB peak | 1020s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2102 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2864 | L0   32.0 ( 64.0 dims) | dead 0.063 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2734 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7100/12207 |   28.1k tok/s | 0.146 s/step | ETA 0.2 h | 52.4 GB peak | 1036s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2125 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2902 | L0   32.0 ( 64.0 dims) | dead 0.065 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2763 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7200/12207 |   28.1k tok/s | 0.146 s/step | ETA 0.2 h | 52.4 GB peak | 1051s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2061 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2823 | L0   32.0 ( 64.0 dims) | dead 0.068 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2681 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7300/12207 |   28.0k tok/s | 0.146 s/step | ETA 0.2 h | 52.4 GB peak | 1067s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2082 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2846 | L0   32.0 ( 64.0 dims) | dead 0.070 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2710 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7400/12207 |   28.0k tok/s | 0.146 s/step | ETA 0.2 h | 52.4 GB peak | 1082s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2094 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2874 | L0   32.0 ( 64.0 dims) | dead 0.072 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2729 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7500/12207 |   28.0k tok/s | 0.146 s/step | ETA 0.2 h | 52.4 GB peak | 1097s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2091 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2869 | L0   32.0 ( 64.0 dims) | dead 0.075 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2731 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7600/12207 |   28.0k tok/s | 0.146 s/step | ETA 0.2 h | 52.4 GB peak | 1113s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2097 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2880 | L0   32.0 ( 64.0 dims) | dead 0.079 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2730 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7700/12207 |   27.9k tok/s | 0.147 s/step | ETA 0.2 h | 55.2 GB peak | 1129s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2125 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2914 | L0   32.0 ( 64.0 dims) | dead 0.081 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2764 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7800/12207 |   27.9k tok/s | 0.147 s/step | ETA 0.2 h | 55.2 GB peak | 1145s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2045 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2814 | L0   32.0 ( 64.0 dims) | dead 0.084 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2672 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7900/12207 |   27.9k tok/s | 0.147 s/step | ETA 0.2 h | 55.2 GB peak | 1160s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2039 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2815 | L0   32.0 ( 64.0 dims) | dead 0.087 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2667 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8000/12207 |   27.9k tok/s | 0.147 s/step | ETA 0.2 h | 55.2 GB peak | 1175s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2078 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2861 | L0   32.0 ( 64.0 dims) | dead 0.089 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2703 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8100/12207 |   27.9k tok/s | 0.147 s/step | ETA 0.2 h | 55.2 GB peak | 1191s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2038 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2803 | L0   32.0 ( 64.0 dims) | dead 0.092 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2650 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8200/12207 |   27.9k tok/s | 0.147 s/step | ETA 0.2 h | 55.2 GB peak | 1206s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2031 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2808 | L0   32.0 ( 64.0 dims) | dead 0.094 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2653 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8300/12207 |   27.8k tok/s | 0.147 s/step | ETA 0.2 h | 55.2 GB peak | 1221s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2028 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2810 | L0   32.0 ( 64.0 dims) | dead 0.097 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2652 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8400/12207 |   27.8k tok/s | 0.147 s/step | ETA 0.2 h | 55.2 GB peak | 1238s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2018 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2801 | L0   32.0 ( 64.0 dims) | dead 0.099 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2642 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8500/12207 |   27.8k tok/s | 0.147 s/step | ETA 0.2 h | 55.2 GB peak | 1253s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2044 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2835 | L0   32.0 ( 64.0 dims) | dead 0.102 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2671 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8600/12207 |   27.8k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1269s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2073 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2868 | L0   32.0 ( 64.0 dims) | dead 0.106 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2700 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8700/12207 |   27.8k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1284s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2044 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2832 | L0   32.0 ( 64.0 dims) | dead 0.109 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2664 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8800/12207 |   27.7k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1299s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2034 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2821 | L0   32.0 ( 64.0 dims) | dead 0.110 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2653 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8900/12207 |   27.7k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1315s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2039 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2830 | L0   32.0 ( 64.0 dims) | dead 0.113 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2665 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9000/12207 |   27.7k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1330s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2042 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2841 | L0   32.0 ( 64.0 dims) | dead 0.117 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2669 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9100/12207 |   27.7k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1345s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1966 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2740 | L0   32.0 ( 64.0 dims) | dead 0.118 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2567 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9200/12207 |   27.7k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1362s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2013 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2794 | L0   32.0 ( 64.0 dims) | dead 0.119 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2620 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9300/12207 |   27.7k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1377s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2053 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2857 | L0   32.0 ( 64.0 dims) | dead 0.121 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2676 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9400/12207 |   27.6k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1393s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2062 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2875 | L0   32.0 ( 64.0 dims) | dead 0.123 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2686 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9500/12207 |   27.6k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1408s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2022 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2824 | L0   32.0 ( 64.0 dims) | dead 0.125 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2641 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9600/12207 |   27.6k tok/s | 0.148 s/step | ETA 0.1 h | 55.2 GB peak | 1425s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2015 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2810 | L0   32.0 ( 64.0 dims) | dead 0.128 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2627 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9700/12207 |   27.6k tok/s | 0.149 s/step | ETA 0.1 h | 55.2 GB peak | 1441s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1975 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2768 | L0   32.0 ( 64.0 dims) | dead 0.129 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2582 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9800/12207 |   27.6k tok/s | 0.149 s/step | ETA 0.1 h | 55.2 GB peak | 1457s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1962 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2755 | L0   32.0 ( 64.0 dims) | dead 0.129 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2575 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9900/12207 |   27.6k tok/s | 0.149 s/step | ETA 0.1 h | 55.2 GB peak | 1472s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1959 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2749 | L0   32.0 ( 64.0 dims) | dead 0.130 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2565 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10000/12207 |   27.5k tok/s | 0.149 s/step | ETA 0.1 h | 55.2 GB peak | 1488s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1929 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2714 | L0   32.0 ( 64.0 dims) | dead 0.131 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2524 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10100/12207 |   27.5k tok/s | 0.149 s/step | ETA 0.1 h | 55.2 GB peak | 1506s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1959 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2767 | L0   32.0 ( 64.0 dims) | dead 0.132 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2566 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10200/12207 |   27.5k tok/s | 0.149 s/step | ETA 0.1 h | 55.2 GB peak | 1521s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1952 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2748 | L0   32.0 ( 64.0 dims) | dead 0.132 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2553 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10300/12207 |   27.5k tok/s | 0.149 s/step | ETA 0.1 h | 55.2 GB peak | 1537s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1941 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2733 | L0   32.0 ( 64.0 dims) | dead 0.133 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2536 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10400/12207 |   27.4k tok/s | 0.149 s/step | ETA 0.1 h | 55.2 GB peak | 1553s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1968 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2780 | L0   32.0 ( 64.0 dims) | dead 0.134 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2575 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10500/12207 |   27.4k tok/s | 0.149 s/step | ETA 0.1 h | 55.2 GB peak | 1570s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1941 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2740 | L0   32.0 ( 64.0 dims) | dead 0.135 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2539 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10600/12207 |   27.4k tok/s | 0.150 s/step | ETA 0.1 h | 55.2 GB peak | 1586s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1955 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2762 | L0   32.0 ( 64.0 dims) | dead 0.136 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2552 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10700/12207 |   27.3k tok/s | 0.150 s/step | ETA 0.1 h | 55.2 GB peak | 1603s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1945 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2759 | L0   32.0 ( 64.0 dims) | dead 0.135 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2546 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10800/12207 |   27.3k tok/s | 0.150 s/step | ETA 0.1 h | 55.2 GB peak | 1619s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1970 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2794 | L0   32.0 ( 64.0 dims) | dead 0.134 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2580 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10900/12207 |   27.3k tok/s | 0.150 s/step | ETA 0.1 h | 55.2 GB peak | 1635s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1893 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2697 | L0   32.0 ( 64.0 dims) | dead 0.134 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2480 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11000/12207 |   27.3k tok/s | 0.150 s/step | ETA 0.1 h | 55.2 GB peak | 1650s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1934 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2753 | L0   32.0 ( 64.0 dims) | dead 0.134 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2531 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11100/12207 |   27.3k tok/s | 0.150 s/step | ETA 0.0 h | 55.2 GB peak | 1666s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1974 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2813 | L0   32.0 ( 64.0 dims) | dead 0.133 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2584 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11200/12207 |   27.3k tok/s | 0.150 s/step | ETA 0.0 h | 55.2 GB peak | 1682s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1980 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2819 | L0   32.0 ( 64.0 dims) | dead 0.133 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2588 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11300/12207 |   27.3k tok/s | 0.150 s/step | ETA 0.0 h | 55.2 GB peak | 1697s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1917 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2748 | L0   32.0 ( 64.0 dims) | dead 0.132 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2503 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11400/12207 |   27.3k tok/s | 0.150 s/step | ETA 0.0 h | 55.2 GB peak | 1713s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1886 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2691 | L0   32.0 ( 64.0 dims) | dead 0.132 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2461 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11500/12207 |   27.3k tok/s | 0.150 s/step | ETA 0.0 h | 55.2 GB peak | 1728s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1927 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2755 | L0   32.0 ( 64.0 dims) | dead 0.131 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2520 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11600/12207 |   27.3k tok/s | 0.150 s/step | ETA 0.0 h | 55.2 GB peak | 1743s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2024 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2890 | L0   32.0 ( 64.0 dims) | dead 0.131 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2642 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11700/12207 |   27.2k tok/s | 0.150 s/step | ETA 0.0 h | 55.2 GB peak | 1760s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1989 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2846 | L0   32.0 ( 64.0 dims) | dead 0.130 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2599 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11800/12207 |   27.2k tok/s | 0.151 s/step | ETA 0.0 h | 55.2 GB peak | 1776s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1950 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2786 | L0   32.0 ( 64.0 dims) | dead 0.130 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2546 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11900/12207 |   27.2k tok/s | 0.151 s/step | ETA 0.0 h | 55.2 GB peak | 1794s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1908 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2729 | L0   32.0 ( 64.0 dims) | dead 0.129 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2496 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  12000/12207 |   27.1k tok/s | 0.151 s/step | ETA 0.0 h | 55.2 GB peak | 1811s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1971 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2828 | L0   32.0 ( 64.0 dims) | dead 0.128 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2577 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  12100/12207 |   27.1k tok/s | 0.151 s/step | ETA 0.0 h | 55.2 GB peak | 1829s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1928 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2765 | L0   32.0 ( 64.0 dims) | dead 0.128 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2521 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  12200/12207 |   27.1k tok/s | 0.151 s/step | ETA 0.0 h | 55.2 GB peak | 1847s
+   L13_topk_sae_b1_w64k_s0            fvu 0.2005 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2865 | L0   32.0 ( 64.0 dims) | dead 0.128 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2615 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  12206/12207 |   27.1k tok/s | 0.151 s/step | ETA 0.0 h | 55.2 GB peak | 1848s
+   L13_topk_sae_b1_w64k_s0            fvu 0.1916 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L13_grassmann_b2_w64k_s0           fvu 0.2746 | L0   32.0 ( 64.0 dims) | dead 0.128 | moves 0
+   L13_vanilla_b2_w64k_s0             fvu 0.2504 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+saved /mnt/bhoonidhi_rd/norm/runs/L13_topk_sae_b1_w64k_s0/model.pt
+saved /mnt/bhoonidhi_rd/norm/runs/L13_grassmann_b2_w64k_s0/model.pt
+saved /mnt/bhoonidhi_rd/norm/runs/L13_vanilla_b2_w64k_s0/model.pt

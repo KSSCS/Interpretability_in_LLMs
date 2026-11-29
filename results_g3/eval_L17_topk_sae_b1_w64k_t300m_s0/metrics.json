@@ -1,0 +1,134 @@
+{
+ "recon": {
+  "fvu": 0.027865376059515067,
+  "l0_units": 127.997468,
+  "l0_dims": 127.997468,
+  "dead_frac": 0.110198974609375,
+  "fires_size1": 0.9999999403953552
+ },
+ "ce": {
+  "ce_spliced": 2.8521379828453064,
+  "delta_ce": 0.06337851285934448,
+  "ce_recovered": 0.9972569235969193
+ },
+ "baseline": {
+  "ce_clean": 2.788759469985962,
+  "ce_zero": 25.893661975860596
+ },
+ "concepts": {
+  "weekday": {
+   "geometry": "circle",
+   "units_to_90": null,
+   "capture_at_stop": 0.7676855878671631,
+   "top_unit_capture": 0.14763031899929047,
+   "best_unit": 5654,
+   "best_unit_size": 1,
+   "best_unit_pr": 1.0,
+   "best_unit_fire_rate": 0.5714285969734192,
+   "n_selective_units": 564,
+   "active_selective_per_example": 83.97222900390625,
+   "cofire_mean_corr": 0.03758137300610542,
+   "geom_units": [
+    5654,
+    31107
+   ],
+   "geom_score": 0.7930360436439514,
+   "regime": "dilution"
+  },
+  "month": {
+   "geometry": "circle",
+   "units_to_90": null,
+   "capture_at_stop": 0.8359236620453885,
+   "top_unit_capture": 0.3257812261581421,
+   "best_unit": 20881,
+   "best_unit_size": 1,
+   "best_unit_pr": 1.0,
+   "best_unit_fire_rate": 1.0,
+   "n_selective_units": 580,
+   "active_selective_per_example": 81.84375,
+   "cofire_mean_corr": 0.2565307319164276,
+   "geom_units": [
+    20881,
+    31107
+   ],
+   "geom_score": 0.5965831875801086,
+   "regime": "dilution"
+  },
+  "year": {
+   "geometry": "line",
+   "units_to_90": null,
+   "capture_at_stop": 0.7346176602441119,
+   "top_unit_capture": 0.3194107115268707,
+   "best_unit": 31107,
+   "best_unit_size": 1,
+   "best_unit_pr": 1.0,
+   "best_unit_fire_rate": 0.9408450126647949,
+   "n_selective_units": 466,
+   "active_selective_per_example": 80.94436645507812,
+   "cofire_mean_corr": 0.04226591810584068,
+   "geom_units": [
+    31107,
+    20881
+   ],
+   "geom_score": 0.929611086845398,
+   "regime": "dilution"
+  },
+  "hue": {
+   "geometry": "circle",
+   "units_to_90": null,
+   "capture_at_stop": 0.8251656957072555,
+   "top_unit_capture": 0.6067559719085693,
+   "best_unit": 20881,
+   "best_unit_size": 1,
+   "best_unit_pr": 1.0,
+   "best_unit_fire_rate": 1.0,
+   "n_selective_units": 464,
+   "active_selective_per_example": 83.0,
+   "cofire_mean_corr": 0.09615636616945267,
+   "geom_units": [
+    20881,
+    31107
+   ],
+   "geom_score": 0.3899933099746704,
+   "regime": "dilution"
+  },
+  "number": {
+   "geometry": "line",
+   "units_to_90": null,
+   "capture_at_stop": 0.8120049921562895,
+   "top_unit_capture": 0.2120991051197052,
+   "best_unit": 16697,
+   "best_unit_size": 1,
+   "best_unit_pr": 1.0,
+   "best_unit_fire_rate": 0.9980000257492065,
+   "n_selective_units": 569,
+   "active_selective_per_example": 81.58350372314453,
+   "cofire_mean_corr": 0.1269635707139969,
+   "geom_units": [
+    16697,
+    20881
+   ],
+   "geom_score": 0.5973957180976868,
+   "regime": "dilution"
+  },
+  "plural": {
+   "geometry": "binary",
+   "units_to_90": 3,
+   "capture_at_stop": 0.921611737459898,
+   "top_unit_capture": 0.8352330327033997,
+   "best_unit": 20881,
+   "best_unit_size": 1,
+   "best_unit_pr": 1.0,
+   "best_unit_fire_rate": 1.0,
+   "n_selective_units": 457,
+   "active_selective_per_example": 71.7699966430664,
+   "cofire_mean_corr": 0.11158546805381775,
+   "geom_units": [
+    20881,
+    31107
+   ],
+   "geom_score": null,
+   "regime": "dilution"
+  }
+ }
+}

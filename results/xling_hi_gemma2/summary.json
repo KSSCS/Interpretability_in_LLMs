@@ -1,0 +1,14 @@
+{
+ "task_accuracy": {
+  "weekday/en": 1.0,
+  "weekday/fr": 1.0,
+  "weekday/de": 1.0,
+  "weekday/es": 1.0,
+  "weekday/hi": 0.3571428656578064,
+  "month/en": 0.9583333134651184,
+  "month/fr": 0.75,
+  "month/de": 0.9583333134651184,
+  "month/es": 1.0,
+  "month/hi": 0.8333333134651184
+ }
+}

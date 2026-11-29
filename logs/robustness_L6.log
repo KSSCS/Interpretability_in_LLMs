@@ -1,0 +1,1221 @@
+nohup: ignoring input
+[GPUBuffer] /mnt/bhoonidhi_rd/norm/data/acts_L6/train: 20,000,000 tokens in 10 shards; 4 on GPU (34.3 GB), streaming the rest
+training 6 featurizer(s) on identical batches: steps=12207 batch=4096 amp=bf16 device=cuda
+  L6_topk_sae_b1_s0: G=16384 sizes={1: 16384} k=64 select=relu_topk tied=False
+  L6_vanilla_b2_s0: G=8192 sizes={2: 8192} k=32 select=raw tied=False
+  L6_grassmann_b2_s0: G=8192 sizes={2: 8192} k=32 select=raw tied=True
+  L6_grouplasso_b2_s0: G=8192 sizes={2: 8192} k=32 select=grouplasso tied=False
+  L6_vanilla_b3_s0: G=5461 sizes={3: 5461} k=21 select=raw tied=False
+  L6_vanilla_b4_s0: G=4096 sizes={4: 4096} k=16 select=raw tied=False
+step      0/12207 |   16.0k tok/s | 0.255 s/step | ETA 0.9 h | 41.9 GB peak | 0s
+   L6_topk_sae_b1_s0                  fvu 0.8138 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.8515 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.8513 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.9537 | L0   34.7 ( 69.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.8789 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.8930 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    100/12207 |   45.3k tok/s | 0.091 s/step | ETA 0.3 h | 42.4 GB peak | 9s
+   L6_topk_sae_b1_s0                  fvu 0.7924 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.8383 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.8390 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.9286 | L0   51.1 (102.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.8684 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.8836 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    200/12207 |   45.7k tok/s | 0.090 s/step | ETA 0.3 h | 42.4 GB peak | 18s
+   L6_topk_sae_b1_s0                  fvu 0.7382 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.7922 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.7786 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.7568 | L0  167.8 (335.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.8185 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.8309 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    300/12207 |   45.8k tok/s | 0.089 s/step | ETA 0.3 h | 42.4 GB peak | 27s
+   L6_topk_sae_b1_s0                  fvu 0.6469 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.6950 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.6872 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.4730 | L0  393.3 (786.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.7056 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.7060 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    400/12207 |   45.9k tok/s | 0.089 s/step | ETA 0.3 h | 42.4 GB peak | 36s
+   L6_topk_sae_b1_s0                  fvu 0.5606 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.5933 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.6165 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3288 | L0  516.3 (1032.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.5995 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.6029 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    500/12207 |   46.0k tok/s | 0.089 s/step | ETA 0.3 h | 42.4 GB peak | 45s
+   L6_topk_sae_b1_s0                  fvu 0.4922 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.5174 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.5633 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2738 | L0  572.1 (1144.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.5264 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.5360 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    600/12207 |   46.0k tok/s | 0.089 s/step | ETA 0.3 h | 42.4 GB peak | 54s
+   L6_topk_sae_b1_s0                  fvu 0.4443 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.4698 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.5307 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2439 | L0  603.1 (1206.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.4827 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.4954 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    700/12207 |   46.0k tok/s | 0.089 s/step | ETA 0.3 h | 42.4 GB peak | 62s
+   L6_topk_sae_b1_s0                  fvu 0.4014 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.4286 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.4961 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2243 | L0  611.6 (1223.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.4439 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.4594 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    800/12207 |   42.7k tok/s | 0.096 s/step | ETA 0.3 h | 42.4 GB peak | 77s
+   L6_topk_sae_b1_s0                  fvu 0.3705 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.3999 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.4685 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2127 | L0  608.4 (1216.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.4181 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.4353 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step    900/12207 |   43.1k tok/s | 0.095 s/step | ETA 0.3 h | 42.4 GB peak | 86s
+   L6_topk_sae_b1_s0                  fvu 0.3439 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.3771 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.4452 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2039 | L0  587.9 (1175.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3981 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.4153 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1000/12207 |   43.3k tok/s | 0.094 s/step | ETA 0.3 h | 42.4 GB peak | 95s
+   L6_topk_sae_b1_s0                  fvu 0.3250 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.3616 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.4273 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.1986 | L0  577.9 (1155.9 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3841 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3999 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1100/12207 |   43.6k tok/s | 0.094 s/step | ETA 0.3 h | 42.4 GB peak | 103s
+   L6_topk_sae_b1_s0                  fvu 0.3043 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.3425 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.4052 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.1952 | L0  536.0 (1071.9 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3666 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3825 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1200/12207 |   43.8k tok/s | 0.094 s/step | ETA 0.3 h | 42.4 GB peak | 112s
+   L6_topk_sae_b1_s0                  fvu 0.2912 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.3310 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3913 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.1979 | L0  491.0 (982.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3547 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3685 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1300/12207 |   44.0k tok/s | 0.093 s/step | ETA 0.3 h | 42.4 GB peak | 121s
+   L6_topk_sae_b1_s0                  fvu 0.2823 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.3232 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3808 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2016 | L0  449.9 (899.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3478 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3609 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1400/12207 |   44.1k tok/s | 0.093 s/step | ETA 0.3 h | 42.4 GB peak | 130s
+   L6_topk_sae_b1_s0                  fvu 0.2708 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.3130 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3686 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2053 | L0  393.8 (787.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3362 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3489 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1500/12207 |   44.2k tok/s | 0.093 s/step | ETA 0.3 h | 42.4 GB peak | 139s
+   L6_topk_sae_b1_s0                  fvu 0.2652 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.3077 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3624 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2156 | L0  348.8 (697.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3316 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3459 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1600/12207 |   44.4k tok/s | 0.092 s/step | ETA 0.3 h | 42.4 GB peak | 148s
+   L6_topk_sae_b1_s0                  fvu 0.2568 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2997 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3531 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2253 | L0  293.8 (587.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3234 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3356 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1700/12207 |   42.9k tok/s | 0.095 s/step | ETA 0.3 h | 42.4 GB peak | 162s
+   L6_topk_sae_b1_s0                  fvu 0.2490 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2926 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3448 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2355 | L0  244.4 (488.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3160 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3281 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1800/12207 |   43.0k tok/s | 0.095 s/step | ETA 0.3 h | 42.4 GB peak | 171s
+   L6_topk_sae_b1_s0                  fvu 0.2449 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2881 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3392 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2508 | L0  201.2 (402.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3116 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3232 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   1900/12207 |   43.2k tok/s | 0.095 s/step | ETA 0.3 h | 42.4 GB peak | 180s
+   L6_topk_sae_b1_s0                  fvu 0.2408 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2836 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3347 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2665 | L0  160.2 (320.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3063 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3193 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2000/12207 |   43.3k tok/s | 0.095 s/step | ETA 0.3 h | 42.4 GB peak | 189s
+   L6_topk_sae_b1_s0                  fvu 0.2360 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2793 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3280 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2837 | L0  123.4 (246.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.3017 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3135 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2100/12207 |   43.4k tok/s | 0.094 s/step | ETA 0.3 h | 42.4 GB peak | 198s
+   L6_topk_sae_b1_s0                  fvu 0.2320 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2750 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3218 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3013 | L0   94.7 (189.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2979 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3093 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2200/12207 |   43.6k tok/s | 0.094 s/step | ETA 0.3 h | 42.4 GB peak | 207s
+   L6_topk_sae_b1_s0                  fvu 0.2270 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2693 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3154 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3137 | L0   74.7 (149.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2915 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3052 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2300/12207 |   43.7k tok/s | 0.094 s/step | ETA 0.3 h | 42.4 GB peak | 216s
+   L6_topk_sae_b1_s0                  fvu 0.2242 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2667 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3115 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3241 | L0   61.5 (122.9 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2892 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.3013 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2400/12207 |   43.8k tok/s | 0.094 s/step | ETA 0.3 h | 42.4 GB peak | 225s
+   L6_topk_sae_b1_s0                  fvu 0.2211 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2638 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3079 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3293 | L0   53.1 (106.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2860 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2985 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2500/12207 |   43.8k tok/s | 0.093 s/step | ETA 0.3 h | 42.4 GB peak | 234s
+   L6_topk_sae_b1_s0                  fvu 0.2187 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2616 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3039 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3330 | L0   46.9 ( 93.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2840 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2957 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2600/12207 |   43.9k tok/s | 0.093 s/step | ETA 0.2 h | 42.4 GB peak | 243s
+   L6_topk_sae_b1_s0                  fvu 0.2155 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2579 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.3006 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3323 | L0   44.1 ( 88.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2794 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2926 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2700/12207 |   44.0k tok/s | 0.093 s/step | ETA 0.2 h | 42.4 GB peak | 252s
+   L6_topk_sae_b1_s0                  fvu 0.2114 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2539 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2954 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3304 | L0   40.6 ( 81.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2757 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2879 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2800/12207 |   44.0k tok/s | 0.093 s/step | ETA 0.2 h | 42.4 GB peak | 260s
+   L6_topk_sae_b1_s0                  fvu 0.2138 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2567 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2969 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3365 | L0   39.2 ( 78.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2783 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2914 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   2900/12207 |   44.1k tok/s | 0.093 s/step | ETA 0.2 h | 42.4 GB peak | 269s
+   L6_topk_sae_b1_s0                  fvu 0.2092 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2526 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2924 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3322 | L0   37.6 ( 75.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2741 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2871 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3000/12207 |   44.2k tok/s | 0.093 s/step | ETA 0.2 h | 42.4 GB peak | 278s
+   L6_topk_sae_b1_s0                  fvu 0.2078 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2505 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2895 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3306 | L0   35.4 ( 70.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2722 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2845 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3100/12207 |   44.2k tok/s | 0.093 s/step | ETA 0.2 h | 42.4 GB peak | 287s
+   L6_topk_sae_b1_s0                  fvu 0.2060 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2479 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2877 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3304 | L0   34.4 ( 68.9 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2700 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2829 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3200/12207 |   44.3k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 296s
+   L6_topk_sae_b1_s0                  fvu 0.2035 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2462 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2848 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3284 | L0   33.3 ( 66.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2680 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2808 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3300/12207 |   44.4k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 305s
+   L6_topk_sae_b1_s0                  fvu 0.1993 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2418 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2797 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3246 | L0   32.3 ( 64.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2627 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2765 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3400/12207 |   44.4k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 314s
+   L6_topk_sae_b1_s0                  fvu 0.2014 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2443 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2810 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3265 | L0   32.8 ( 65.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2663 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2806 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3500/12207 |   44.4k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 323s
+   L6_topk_sae_b1_s0                  fvu 0.2000 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2431 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2786 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3250 | L0   32.0 ( 64.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2641 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2772 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3600/12207 |   44.5k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 332s
+   L6_topk_sae_b1_s0                  fvu 0.2017 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2444 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2790 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3271 | L0   32.2 ( 64.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2658 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2787 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3700/12207 |   44.5k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 341s
+   L6_topk_sae_b1_s0                  fvu 0.1982 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2403 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2756 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3213 | L0   31.8 ( 63.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2622 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2759 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3800/12207 |   44.6k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 349s
+   L6_topk_sae_b1_s0                  fvu 0.1965 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2393 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2733 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3185 | L0   31.8 ( 63.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2615 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2758 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   3900/12207 |   44.6k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 358s
+   L6_topk_sae_b1_s0                  fvu 0.1949 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2370 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2713 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3163 | L0   31.1 ( 62.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2588 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2728 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4000/12207 |   44.6k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 367s
+   L6_topk_sae_b1_s0                  fvu 0.1943 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2369 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2707 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3162 | L0   30.7 ( 61.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2580 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2711 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4100/12207 |   44.7k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 376s
+   L6_topk_sae_b1_s0                  fvu 0.1954 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2381 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2709 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3175 | L0   30.8 ( 61.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2592 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2731 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4200/12207 |   44.7k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 385s
+   L6_topk_sae_b1_s0                  fvu 0.1934 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2360 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2694 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3150 | L0   30.8 ( 61.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2579 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2714 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4300/12207 |   44.7k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 394s
+   L6_topk_sae_b1_s0                  fvu 0.1907 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2337 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2661 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3114 | L0   31.0 ( 62.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2547 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2690 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4400/12207 |   44.7k tok/s | 0.092 s/step | ETA 0.2 h | 42.4 GB peak | 403s
+   L6_topk_sae_b1_s0                  fvu 0.1918 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2342 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2663 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3097 | L0   30.6 ( 61.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2551 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2688 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4500/12207 |   44.8k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 412s
+   L6_topk_sae_b1_s0                  fvu 0.1895 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2314 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2644 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3074 | L0   29.9 ( 59.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2530 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2670 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4600/12207 |   44.8k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 421s
+   L6_topk_sae_b1_s0                  fvu 0.1877 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2301 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2625 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3051 | L0   30.0 ( 60.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2514 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2660 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4700/12207 |   44.8k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 430s
+   L6_topk_sae_b1_s0                  fvu 0.1892 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2310 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2631 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3062 | L0   30.3 ( 60.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2523 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2667 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4800/12207 |   44.8k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 438s
+   L6_topk_sae_b1_s0                  fvu 0.1883 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2298 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2619 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3044 | L0   30.3 ( 60.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2524 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2659 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   4900/12207 |   44.9k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 447s
+   L6_topk_sae_b1_s0                  fvu 0.1862 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2285 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2604 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3027 | L0   30.2 ( 60.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2503 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2641 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5000/12207 |   44.9k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 456s
+   L6_topk_sae_b1_s0                  fvu 0.1859 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2277 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2592 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3014 | L0   30.1 ( 60.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2491 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2635 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5100/12207 |   44.9k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 465s
+   L6_topk_sae_b1_s0                  fvu 0.1854 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2277 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2590 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2995 | L0   30.6 ( 61.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2494 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2641 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5200/12207 |   44.9k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 474s
+   L6_topk_sae_b1_s0                  fvu 0.1886 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2306 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2616 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3049 | L0   30.9 ( 61.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2528 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2682 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5300/12207 |   44.9k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 483s
+   L6_topk_sae_b1_s0                  fvu 0.1834 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2251 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2569 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2985 | L0   30.8 ( 61.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2468 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2619 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5400/12207 |   45.0k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 492s
+   L6_topk_sae_b1_s0                  fvu 0.1829 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2248 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2554 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2958 | L0   30.7 ( 61.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2455 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2605 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5500/12207 |   45.0k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 501s
+   L6_topk_sae_b1_s0                  fvu 0.1866 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2292 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2596 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.3005 | L0   31.1 ( 62.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2507 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2655 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5600/12207 |   45.0k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 510s
+   L6_topk_sae_b1_s0                  fvu 0.1830 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2244 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2550 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2966 | L0   30.3 ( 60.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2461 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2608 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5700/12207 |   45.0k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 519s
+   L6_topk_sae_b1_s0                  fvu 0.1814 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2229 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2533 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2948 | L0   30.9 ( 61.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2452 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2600 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5800/12207 |   45.0k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 527s
+   L6_topk_sae_b1_s0                  fvu 0.1812 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2224 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2532 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2938 | L0   30.4 ( 60.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2445 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2581 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   5900/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 536s
+   L6_topk_sae_b1_s0                  fvu 0.1821 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2241 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2542 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2943 | L0   31.2 ( 62.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2462 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2609 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6000/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 545s
+   L6_topk_sae_b1_s0                  fvu 0.1804 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2220 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2521 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2915 | L0   30.8 ( 61.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2434 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2583 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6100/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 554s
+   L6_topk_sae_b1_s0                  fvu 0.1804 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2214 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2525 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2904 | L0   31.0 ( 62.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2434 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2586 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6200/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.2 h | 42.4 GB peak | 563s
+   L6_topk_sae_b1_s0                  fvu 0.1827 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2236 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2543 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2930 | L0   30.9 ( 61.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2452 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2605 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6300/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 572s
+   L6_topk_sae_b1_s0                  fvu 0.1808 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2220 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2517 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2895 | L0   30.8 ( 61.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2436 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2588 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6400/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 581s
+   L6_topk_sae_b1_s0                  fvu 0.1785 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2193 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2498 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2862 | L0   30.7 ( 61.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2411 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2573 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6500/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 590s
+   L6_topk_sae_b1_s0                  fvu 0.1816 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2234 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2533 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2899 | L0   31.3 ( 62.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2455 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2598 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6600/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 599s
+   L6_topk_sae_b1_s0                  fvu 0.1771 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2172 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2477 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2853 | L0   30.4 ( 60.9 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2389 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2546 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6700/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 608s
+   L6_topk_sae_b1_s0                  fvu 0.1797 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2206 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2509 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2881 | L0   31.0 ( 61.9 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2425 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2581 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6800/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 617s
+   L6_topk_sae_b1_s0                  fvu 0.1790 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2191 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2496 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2866 | L0   30.7 ( 61.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2415 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2566 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   6900/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 627s
+   L6_topk_sae_b1_s0                  fvu 0.1774 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2191 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2499 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2851 | L0   31.0 ( 61.9 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2411 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2566 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7000/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 636s
+   L6_topk_sae_b1_s0                  fvu 0.1773 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2184 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2486 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2851 | L0   30.7 ( 61.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2403 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2557 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7100/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 645s
+   L6_topk_sae_b1_s0                  fvu 0.1802 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2208 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2516 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2877 | L0   31.1 ( 62.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2429 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2583 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7200/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 654s
+   L6_topk_sae_b1_s0                  fvu 0.1741 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2150 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2448 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2783 | L0   30.8 ( 61.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2356 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2515 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7300/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 663s
+   L6_topk_sae_b1_s0                  fvu 0.1748 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2151 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2458 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2791 | L0   30.7 ( 61.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2371 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2519 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7400/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 673s
+   L6_topk_sae_b1_s0                  fvu 0.1778 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2185 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2490 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2821 | L0   31.2 ( 62.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2398 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2556 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7500/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 682s
+   L6_topk_sae_b1_s0                  fvu 0.1738 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2142 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2451 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2774 | L0   30.9 ( 61.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2367 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2513 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7600/12207 |   45.0k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 691s
+   L6_topk_sae_b1_s0                  fvu 0.1760 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2162 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2474 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2792 | L0   30.8 ( 61.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2383 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2535 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7700/12207 |   45.0k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 700s
+   L6_topk_sae_b1_s0                  fvu 0.1736 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2143 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2444 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2762 | L0   31.2 ( 62.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2359 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2516 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7800/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 709s
+   L6_topk_sae_b1_s0                  fvu 0.1742 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2148 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2456 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2774 | L0   30.9 ( 61.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2371 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2523 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   7900/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 718s
+   L6_topk_sae_b1_s0                  fvu 0.1757 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2161 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2465 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2773 | L0   30.9 ( 61.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2368 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2518 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8000/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 727s
+   L6_topk_sae_b1_s0                  fvu 0.1766 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2175 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2481 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2801 | L0   31.1 ( 62.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2393 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2539 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8100/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 736s
+   L6_topk_sae_b1_s0                  fvu 0.1787 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2194 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2506 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2813 | L0   32.0 ( 64.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2418 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2580 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8200/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 745s
+   L6_topk_sae_b1_s0                  fvu 0.1744 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2154 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2460 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2778 | L0   31.1 ( 62.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2369 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2521 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8300/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 754s
+   L6_topk_sae_b1_s0                  fvu 0.1736 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2142 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2452 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2767 | L0   31.4 ( 62.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2357 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2512 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8400/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 763s
+   L6_topk_sae_b1_s0                  fvu 0.1759 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2164 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2476 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2787 | L0   31.9 ( 63.9 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2383 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2546 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8500/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 772s
+   L6_topk_sae_b1_s0                  fvu 0.1748 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2159 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2469 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2782 | L0   31.7 ( 63.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2379 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2529 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8600/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 781s
+   L6_topk_sae_b1_s0                  fvu 0.1738 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2150 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2451 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2772 | L0   31.5 ( 63.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2361 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2520 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8700/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 790s
+   L6_topk_sae_b1_s0                  fvu 0.1735 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2136 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2449 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2756 | L0   32.2 ( 64.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2357 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2515 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8800/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 799s
+   L6_topk_sae_b1_s0                  fvu 0.1753 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2160 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2469 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2768 | L0   32.4 ( 64.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2377 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2528 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   8900/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 808s
+   L6_topk_sae_b1_s0                  fvu 0.1711 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2119 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2423 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2726 | L0   31.1 ( 62.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2327 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2473 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9000/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 817s
+   L6_topk_sae_b1_s0                  fvu 0.1722 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2128 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2437 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2729 | L0   31.5 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2346 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2498 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9100/12207 |   45.1k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 826s
+   L6_topk_sae_b1_s0                  fvu 0.1723 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2135 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2437 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2724 | L0   31.7 ( 63.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2350 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2500 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9200/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 835s
+   L6_topk_sae_b1_s0                  fvu 0.1725 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2131 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2441 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2742 | L0   31.0 ( 62.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2346 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2489 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9300/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 844s
+   L6_topk_sae_b1_s0                  fvu 0.1735 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2146 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2457 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2748 | L0   31.5 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2365 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2510 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9400/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 852s
+   L6_topk_sae_b1_s0                  fvu 0.1711 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2118 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2427 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2714 | L0   31.3 ( 62.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2332 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2488 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9500/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 861s
+   L6_topk_sae_b1_s0                  fvu 0.1748 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2154 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2469 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2751 | L0   31.5 ( 62.9 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2371 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2521 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9600/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 870s
+   L6_topk_sae_b1_s0                  fvu 0.1722 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2127 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2438 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2724 | L0   31.7 ( 63.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2339 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2500 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9700/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 879s
+   L6_topk_sae_b1_s0                  fvu 0.1716 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2122 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2435 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2725 | L0   31.1 ( 62.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2341 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2491 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9800/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 888s
+   L6_topk_sae_b1_s0                  fvu 0.1735 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2146 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2458 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2738 | L0   31.5 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2370 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2519 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step   9900/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 897s
+   L6_topk_sae_b1_s0                  fvu 0.1735 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2145 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2458 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2736 | L0   31.8 ( 63.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2362 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2513 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10000/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 906s
+   L6_topk_sae_b1_s0                  fvu 0.1700 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2112 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2419 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2696 | L0   31.0 ( 62.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2331 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2479 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10100/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 915s
+   L6_topk_sae_b1_s0                  fvu 0.1708 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2112 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2429 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2691 | L0   31.4 ( 62.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2331 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2491 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10200/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.1 h | 42.4 GB peak | 924s
+   L6_topk_sae_b1_s0                  fvu 0.1722 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2134 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2443 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2712 | L0   31.3 ( 62.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2349 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2500 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10300/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 933s
+   L6_topk_sae_b1_s0                  fvu 0.1702 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2106 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2424 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2695 | L0   31.4 ( 62.8 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2321 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2480 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10400/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 942s
+   L6_topk_sae_b1_s0                  fvu 0.1729 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2142 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2457 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2718 | L0   31.9 ( 63.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2362 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2518 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10500/12207 |   45.3k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 951s
+   L6_topk_sae_b1_s0                  fvu 0.1700 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2103 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2424 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2687 | L0   31.3 ( 62.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2313 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2468 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10600/12207 |   45.3k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 960s
+   L6_topk_sae_b1_s0                  fvu 0.1729 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2137 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2455 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2716 | L0   32.1 ( 64.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2355 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2511 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10700/12207 |   45.3k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 968s
+   L6_topk_sae_b1_s0                  fvu 0.1741 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2149 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2469 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2728 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2365 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2518 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10800/12207 |   45.3k tok/s | 0.090 s/step | ETA 0.0 h | 42.4 GB peak | 977s
+   L6_topk_sae_b1_s0                  fvu 0.1702 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2103 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2418 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2679 | L0   31.6 ( 63.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2317 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2471 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  10900/12207 |   45.3k tok/s | 0.090 s/step | ETA 0.0 h | 42.4 GB peak | 986s
+   L6_topk_sae_b1_s0                  fvu 0.1711 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2114 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2438 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2685 | L0   32.1 ( 64.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2328 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2484 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11000/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 996s
+   L6_topk_sae_b1_s0                  fvu 0.1705 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2109 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2424 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2686 | L0   31.8 ( 63.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2325 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2482 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11100/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1006s
+   L6_topk_sae_b1_s0                  fvu 0.1701 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2108 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2425 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2683 | L0   31.8 ( 63.6 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2326 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2470 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11200/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1015s
+   L6_topk_sae_b1_s0                  fvu 0.1700 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2110 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2429 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2683 | L0   31.9 ( 63.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2323 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2477 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11300/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1024s
+   L6_topk_sae_b1_s0                  fvu 0.1694 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2092 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2415 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2680 | L0   31.6 ( 63.1 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2306 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2468 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11400/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1033s
+   L6_topk_sae_b1_s0                  fvu 0.1696 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2101 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2417 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2671 | L0   32.1 ( 64.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2317 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2469 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11500/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1042s
+   L6_topk_sae_b1_s0                  fvu 0.1701 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2106 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2425 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2685 | L0   32.1 ( 64.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2317 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2469 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11600/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1051s
+   L6_topk_sae_b1_s0                  fvu 0.1712 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2116 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2442 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2696 | L0   32.4 ( 64.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2339 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2489 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11700/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1060s
+   L6_topk_sae_b1_s0                  fvu 0.1703 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2103 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2425 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2687 | L0   31.7 ( 63.4 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2320 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2470 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11800/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1068s
+   L6_topk_sae_b1_s0                  fvu 0.1669 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2072 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2396 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2645 | L0   31.8 ( 63.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2285 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2434 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  11900/12207 |   45.2k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1077s
+   L6_topk_sae_b1_s0                  fvu 0.1688 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2094 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2415 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2677 | L0   31.8 ( 63.7 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2306 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2470 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  12000/12207 |   45.3k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1086s
+   L6_topk_sae_b1_s0                  fvu 0.1691 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2093 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2419 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2681 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2310 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2467 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  12100/12207 |   45.3k tok/s | 0.091 s/step | ETA 0.0 h | 42.4 GB peak | 1095s
+   L6_topk_sae_b1_s0                  fvu 0.1675 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2073 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2400 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2667 | L0   31.6 ( 63.2 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2287 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2439 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  12200/12207 |   45.3k tok/s | 0.090 s/step | ETA 0.0 h | 42.4 GB peak | 1104s
+   L6_topk_sae_b1_s0                  fvu 0.1688 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2093 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2417 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2673 | L0   31.7 ( 63.5 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2300 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2452 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+step  12206/12207 |   45.3k tok/s | 0.090 s/step | ETA 0.0 h | 42.4 GB peak | 1105s
+   L6_topk_sae_b1_s0                  fvu 0.1697 | L0   64.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b2_s0                   fvu 0.2100 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grassmann_b2_s0                 fvu 0.2425 | L0   32.0 ( 64.0 dims) | dead 0.000 | moves 0
+   L6_grouplasso_b2_s0                fvu 0.2675 | L0   32.1 ( 64.3 dims) | dead 0.000 | moves 0
+   L6_vanilla_b3_s0                   fvu 0.2311 | L0   21.0 ( 63.0 dims) | dead 0.000 | moves 0
+   L6_vanilla_b4_s0                   fvu 0.2474 | L0   16.0 ( 64.0 dims) | dead 0.000 | moves 0
+saved /mnt/bhoonidhi_rd/norm/runs/L6_topk_sae_b1_s0/model.pt
+saved /mnt/bhoonidhi_rd/norm/runs/L6_vanilla_b2_s0/model.pt
+saved /mnt/bhoonidhi_rd/norm/runs/L6_grassmann_b2_s0/model.pt
+saved /mnt/bhoonidhi_rd/norm/runs/L6_grouplasso_b2_s0/model.pt
+saved /mnt/bhoonidhi_rd/norm/runs/L6_vanilla_b3_s0/model.pt
+saved /mnt/bhoonidhi_rd/norm/runs/L6_vanilla_b4_s0/model.pt
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:  39%|███▉      | 112/288 [00:00<00:00, 1117.93it/s]Loading weights:  81%|████████▏ | 234/288 [00:00<00:00, 1175.23it/s]Loading weights: 100%|██████████| 288/288 [00:00<00:00, 1179.82it/s]
+baseline CE: {'ce_clean': 2.9482752084732056, 'ce_zero': 17.277564525604248}
+
+=== L6_topk_sae_b1_s0
+{
+ "run": "L6_topk_sae_b1_s0",
+ "fvu": 0.17219722884718164,
+ "l0_units": 64.0,
+ "l0_dims": 64.0,
+ "dead_frac": 6.103515625e-05,
+ "fires_size1": 1.0,
+ "ce_spliced": 3.0028197169303894,
+ "delta_ce": 0.05454450845718384,
+ "ce_recovered": 0.9961934952076112,
+ "weekday_units90": null,
+ "weekday_topcap": 0.236,
+ "weekday_size": 1,
+ "weekday_geom": 0.829,
+ "weekday_regime": "dilution",
+ "month_units90": 39,
+ "month_topcap": 0.145,
+ "month_size": 1,
+ "month_geom": 0.699,
+ "month_regime": "dilution",
+ "year_units90": null,
+ "year_topcap": 0.106,
+ "year_size": 1,
+ "year_geom": 0.624,
+ "year_regime": "dilution",
+ "hue_units90": null,
+ "hue_topcap": 0.062,
+ "hue_size": 1,
+ "hue_geom": 0.573,
+ "hue_regime": "dilution",
+ "number_units90": null,
+ "number_topcap": 0.07,
+ "number_size": 1,
+ "number_geom": 0.763,
+ "number_regime": "dilution",
+ "plural_units90": null,
+ "plural_topcap": 0.676,
+ "plural_size": 1,
+ "plural_geom": null,
+ "plural_regime": "dilution"
+}
+  [18.9 GB peak]
+
+=== L6_vanilla_b2_s0
+{
+ "run": "L6_vanilla_b2_s0",
+ "fvu": 0.21263100236523502,
+ "l0_units": 32.0,
+ "l0_dims": 64.0,
+ "dead_frac": 0.018798828125,
+ "fires_size2": 1.0,
+ "ce_spliced": 3.0340815782546997,
+ "delta_ce": 0.08580636978149414,
+ "ce_recovered": 0.9940118195758033,
+ "weekday_units90": null,
+ "weekday_topcap": 0.203,
+ "weekday_size": 2,
+ "weekday_geom": 0.526,
+ "weekday_regime": "shattering",
+ "month_units90": 29,
+ "month_topcap": 0.153,
+ "month_size": 2,
+ "month_geom": 0.597,
+ "month_regime": "dilution",
+ "year_units90": 37,
+ "year_topcap": 0.16,
+ "year_size": 2,
+ "year_geom": 0.801,
+ "year_regime": "dilution",
+ "hue_units90": null,
+ "hue_topcap": 0.102,
+ "hue_size": 2,
+ "hue_geom": 0.474,
+ "hue_regime": "dilution",
+ "number_units90": null,
+ "number_topcap": 0.116,
+ "number_size": 2,
+ "number_geom": 0.653,
+ "number_regime": "dilution",
+ "plural_units90": null,
+ "plural_topcap": 0.701,
+ "plural_size": 2,
+ "plural_geom": null,
+ "plural_regime": "shattering"
+}
+  [18.9 GB peak]
+
+=== L6_grassmann_b2_s0
+{
+ "run": "L6_grassmann_b2_s0",
+ "fvu": 0.24423346062015677,
+ "l0_units": 32.0,
+ "l0_dims": 64.0,
+ "dead_frac": 0.0001220703125,
+ "fires_size2": 1.0,
+ "ce_spliced": 3.06712406873703,
+ "delta_ce": 0.11884886026382446,
+ "ce_recovered": 0.991705878942528,
+ "weekday_units90": null,
+ "weekday_topcap": 0.192,
+ "weekday_size": 2,
+ "weekday_geom": 0.804,
+ "weekday_regime": "dilution",
+ "month_units90": 38,
+ "month_topcap": 0.214,
+ "month_size": 2,
+ "month_geom": 0.666,
+ "month_regime": "shattering",
+ "year_units90": 48,
+ "year_topcap": 0.15,
+ "year_size": 2,
+ "year_geom": 0.413,
+ "year_regime": "dilution",
+ "hue_units90": null,
+ "hue_topcap": 0.087,
+ "hue_size": 2,
+ "hue_geom": 0.554,
+ "hue_regime": "dilution",
+ "number_units90": null,
+ "number_topcap": 0.111,
+ "number_size": 2,
+ "number_geom": 0.737,
+ "number_regime": "dilution",
+ "plural_units90": null,
+ "plural_topcap": 0.556,
+ "plural_size": 2,
+ "plural_geom": null,
+ "plural_regime": "dilution"
+}
+  [18.9 GB peak]
+
+=== L6_grouplasso_b2_s0
+{
+ "run": "L6_grouplasso_b2_s0",
+ "fvu": 0.2699362992503929,
+ "l0_units": 32.123614,
+ "l0_dims": 64.247228,
+ "dead_frac": 0.0,
+ "fires_size2": 1.0,
+ "ce_spliced": 3.108571231365204,
+ "delta_ce": 0.1602960228919983,
+ "ce_recovered": 0.9888134003477507,
+ "weekday_units90": null,
+ "weekday_topcap": 0.335,
+ "weekday_size": 2,
+ "weekday_geom": 0.552,
+ "weekday_regime": "dilution",
+ "month_units90": 13,
+ "month_topcap": 0.143,
+ "month_size": 2,
+ "month_geom": 0.558,
+ "month_regime": "dilution",
+ "year_units90": 31,
+ "year_topcap": 0.147,
+ "year_size": 2,
+ "year_geom": 0.841,
+ "year_regime": "dilution",
+ "hue_units90": null,
+ "hue_topcap": 0.091,
+ "hue_size": 2,
+ "hue_geom": 0.277,
+ "hue_regime": "dilution",
+ "number_units90": null,
+ "number_topcap": 0.097,
+ "number_size": 2,
+ "number_geom": 0.544,
+ "number_regime": "dilution",
+ "plural_units90": null,
+ "plural_topcap": 0.451,
+ "plural_size": 2,
+ "plural_geom": null,
+ "plural_regime": "dilution"
+}
+  [18.9 GB peak]
+
+=== L6_vanilla_b3_s0
+{
+ "run": "L6_vanilla_b3_s0",
+ "fvu": 0.2337339049411619,
+ "l0_units": 21.0,
+ "l0_dims": 63.0,
+ "dead_frac": 0.11591283977031708,
+ "fires_size3": 1.0,
+ "ce_spliced": 3.0690194368362427,
+ "delta_ce": 0.12074422836303711,
+ "ce_recovered": 0.9915736066394665,
+ "weekday_units90": null,
+ "weekday_topcap": 0.266,
+ "weekday_size": 3,
+ "weekday_geom": 0.649,
+ "weekday_regime": "shattering",
+ "month_units90": 29,
+ "month_topcap": 0.228,
+ "month_size": 3,
+ "month_geom": 0.889,
+ "month_regime": "dilution",
+ "year_units90": 28,
+ "year_topcap": 0.244,
+ "year_size": 3,
+ "year_geom": 0.835,
+ "year_regime": "dilution",
+ "hue_units90": null,
+ "hue_topcap": 0.093,
+ "hue_size": 3,
+ "hue_geom": 0.543,
+ "hue_regime": "dilution",
+ "number_units90": null,
+ "number_topcap": 0.102,
+ "number_size": 3,
+ "number_geom": 0.376,
+ "number_regime": "dilution",
+ "plural_units90": null,
+ "plural_topcap": 0.697,
+ "plural_size": 3,
+ "plural_geom": null,
+ "plural_regime": "dilution"
+}
+  [18.9 GB peak]
+
+=== L6_vanilla_b4_s0
+{
+ "run": "L6_vanilla_b4_s0",
+ "fvu": 0.24870716082077154,
+ "l0_units": 16.0,
+ "l0_dims": 64.0,
+ "dead_frac": 0.177734375,
+ "fires_size4": 1.0,
+ "ce_spliced": 3.084254503250122,
+ "delta_ce": 0.1359792947769165,
+ "ce_recovered": 0.9905103950539718,
+ "weekday_units90": null,
+ "weekday_topcap": 0.332,
+ "weekday_size": 4,
+ "weekday_geom": 0.604,
+ "weekday_regime": "shattering",
+ "month_units90": 29,
+ "month_topcap": 0.325,
+ "month_size": 4,
+ "month_geom": 0.949,
+ "month_regime": "dilution",
+ "year_units90": 23,
+ "year_topcap": 0.193,
+ "year_size": 4,
+ "year_geom": 0.568,
+ "year_regime": "dilution",
+ "hue_units90": null,
+ "hue_topcap": 0.2,
+ "hue_size": 4,
+ "hue_geom": 0.916,
+ "hue_regime": "shattering",
+ "number_units90": null,
+ "number_topcap": 0.136,
+ "number_size": 4,
+ "number_geom": 0.835,
+ "number_regime": "dilution",
+ "plural_units90": null,
+ "plural_topcap": 0.722,
+ "plural_size": 4,
+ "plural_geom": null,
+ "plural_regime": "dilution"
+}
+  [18.9 GB peak]
+
+wrote /home/karan/Documents/norm/manifold_blocks/results/summary_L6.csv
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 91/288 [00:00<00:00, 896.74it/s]Loading weights:  77%|███████▋  | 223/288 [00:00<00:00, 1127.30it/s]Loading weights: 100%|██████████| 288/288 [00:00<00:00, 1135.00it/s]
+
+=== L6_topk_sae_b1_s0
+concept  | eff@2  eff@4  eff@6  eff@8  eff@12 eff@16 | top: size  cap   eff  fire  ent | sel  ent  act/ex
+weekday  |  0.49   0.45   0.46   0.52   0.59   0.64 |    1  0.24  0.56  0.65 0.91 | 236 0.69  46.6
+month    |  0.57   0.61   0.61   0.62   0.66   0.74 |    1  0.14  0.56  0.21 0.52 | 242 0.76  46.7
+year     |  0.39   0.49   0.53   0.56   0.59   0.63 |    1  0.11  0.31  0.48 0.84 | 197 0.80  49.4
+hue      |  0.25   0.31   0.34   0.37   0.44   0.49 |    1  0.06  0.21  0.20 0.43 | 230 0.53  43.5
+number   |  0.39   0.42   0.45   0.48   0.54   0.58 |    1  0.07  0.33  0.60 0.90 | 211 0.83  45.9
+plural   |  0.74   0.77   0.79   0.80   0.81   0.82 |    1  0.68  0.68  0.50 0.00 | 273 0.89  40.3
+  causal (patch span of greedy units vs PCA ceiling, same dims):
+    weekday  d=2 (2 units): flip 0.00 effect 0.17   |  PCA flip 0.35 effect 0.50
+    weekday  d=4 (4 units): flip 0.10 effect 0.28   |  PCA flip 0.76 effect 0.81
+    weekday  d=6 (6 units): flip 0.38 effect 0.44   |  PCA flip 1.00 effect 1.00
+    month    d=2 (2 units): flip 0.08 effect 0.22   |  PCA flip 0.19 effect 0.45
+    month    d=4 (4 units): flip 0.20 effect 0.40   |  PCA flip 0.56 effect 0.65
+    month    d=6 (6 units): flip 0.34 effect 0.48   |  PCA flip 0.75 effect 0.79
+
+=== L6_grassmann_b2_s0
+concept  | eff@2  eff@4  eff@6  eff@8  eff@12 eff@16 | top: size  cap   eff  fire  ent | sel  ent  act/ex
+weekday  |  0.32   0.39   0.38   0.42   0.50   0.56 |    2  0.19  0.32  0.92 1.00 | 110 0.62  25.1
+month    |  0.46   0.54   0.56   0.57   0.61   0.70 |    2  0.21  0.46  0.55 0.81 | 115 0.71  24.0
+year     |  0.29   0.40   0.48   0.52   0.56   0.60 |    2  0.15  0.29  0.65 0.91 |  91 0.77  23.3
+hue      |  0.18   0.21   0.24   0.28   0.37   0.42 |    2  0.09  0.18  0.57 0.83 | 116 0.43  20.7
+number   |  0.35   0.39   0.43   0.48   0.53   0.57 |    2  0.11  0.35  0.91 0.98 |  99 0.82  23.2
+plural   |  0.56   0.64   0.71   0.72   0.75   0.77 |    2  0.56  0.56  0.50 0.08 | 142 0.91  16.8
+  causal (patch span of greedy units vs PCA ceiling, same dims):
+    weekday  d=2 (1 units): flip 0.00 effect 0.09   |  PCA flip 0.35 effect 0.50
+    weekday  d=4 (2 units): flip 0.05 effect 0.17   |  PCA flip 0.76 effect 0.81
+    weekday  d=6 (3 units): flip 0.11 effect 0.25   |  PCA flip 1.00 effect 1.00
+    month    d=2 (1 units): flip 0.04 effect 0.16   |  PCA flip 0.19 effect 0.45
+    month    d=4 (2 units): flip 0.16 effect 0.35   |  PCA flip 0.56 effect 0.65
+    month    d=6 (3 units): flip 0.25 effect 0.42   |  PCA flip 0.75 effect 0.79
+
+=== L6_vanilla_b2_s0
+concept  | eff@2  eff@4  eff@6  eff@8  eff@12 eff@16 | top: size  cap   eff  fire  ent | sel  ent  act/ex
+weekday  |  0.33   0.39   0.45   0.50   0.58   0.64 |    2  0.20  0.33  1.00 1.00 | 111 0.74  19.2
+month    |  0.33   0.40   0.45   0.49   0.54   0.63 |    2  0.15  0.33  0.63 0.97 |  96 0.76  20.5
+year     |  0.31   0.41   0.49   0.51   0.55   0.60 |    2  0.16  0.31  0.63 0.90 |  88 0.80  21.0
+hue      |  0.21   0.24   0.27   0.32   0.46   0.54 |    2  0.10  0.21  0.30 0.58 |  99 0.56  17.9
+number   |  0.36   0.38   0.42   0.45   0.49   0.54 |    2  0.12  0.36  0.78 0.95 |  88 0.86  21.4
+plural   |  0.70   0.73   0.75   0.76   0.78   0.79 |    2  0.70  0.70  0.50 0.05 | 107 0.91  15.0
+  causal (patch span of greedy units vs PCA ceiling, same dims):
+    weekday  d=2 (1 units): flip 0.00 effect 0.09   |  PCA flip 0.35 effect 0.50
+    weekday  d=4 (2 units): flip 0.07 effect 0.17   |  PCA flip 0.76 effect 0.81
+    weekday  d=6 (3 units): flip 0.11 effect 0.28   |  PCA flip 1.00 effect 1.00
+    month    d=2 (1 units): flip 0.02 effect 0.09   |  PCA flip 0.19 effect 0.45
+    month    d=4 (2 units): flip 0.06 effect 0.19   |  PCA flip 0.56 effect 0.65
+    month    d=6 (3 units): flip 0.11 effect 0.29   |  PCA flip 0.75 effect 0.79
+[GemmaScope] layer 6 width 16k: available L0 [19, 36, 70, 144, 301], using 70 (closest to 64)
+[GemmaScope] loaded params.npz: G=16384
+
+=== gemmascope_L6_16k_l070
+concept  | eff@2  eff@4  eff@6  eff@8  eff@12 eff@16 | top: size  cap   eff  fire  ent | sel  ent  act/ex
+weekday  |  0.70   0.72   0.70   0.77   0.84   0.87 |    1  0.30  0.71  0.69 0.92 | 217 0.83  43.1
+month    |  0.59   0.66   0.71   0.75   0.82   0.88 |    1  0.15  0.57  0.61 0.87 | 197 0.85  36.5
+year     |  0.38   0.47   0.51   0.54   0.60   0.65 |    1  0.11  0.32  0.48 0.84 | 149 0.80  31.1
+hue      |  0.25   0.34   0.31   0.31   0.36   0.40 |    1  0.05  0.18  0.12 0.00 | 343 0.59  76.2
+number   |  0.52   0.51   0.53   0.57   0.63   0.68 |    1  0.11  0.53  0.58 0.88 | 157 0.82  30.4
+plural   |  0.74   0.77   0.79   0.80   0.82   0.83 |    1  0.67  0.67  0.50 0.00 | 268 0.91  42.3
+  causal (patch span of greedy units vs PCA ceiling, same dims):
+    weekday  d=2 (2 units): flip 0.10 effect 0.27   |  PCA flip 0.35 effect 0.50
+    weekday  d=4 (4 units): flip 0.36 effect 0.51   |  PCA flip 0.76 effect 0.81
+    weekday  d=6 (6 units): flip 0.52 effect 0.62   |  PCA flip 1.00 effect 1.00
+    month    d=2 (2 units): flip 0.09 effect 0.23   |  PCA flip 0.19 effect 0.45
+    month    d=4 (4 units): flip 0.25 effect 0.43   |  PCA flip 0.56 effect 0.65
+    month    d=6 (6 units): flip 0.44 effect 0.60   |  PCA flip 0.75 effect 0.79
+wrote /home/karan/Documents/norm/manifold_blocks/results/capture_diag_L6.csv
+wrote /home/karan/Documents/norm/manifold_blocks/results/capture_diag_L6_causal.csv
+L6 DONE

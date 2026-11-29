@@ -1,0 +1,65 @@
+model_path: ~/Documents/Models/gemma2
+device: cuda
+model_dtype: bfloat16
+attn_implementation: eager
+seed: 0
+
+paths:
+  data: /mnt/bhoonidhi_rd/norm/data
+  runs: /mnt/bhoonidhi_rd/norm/runs
+  results: results
+
+benchmark:
+  batch_size: 128
+  test_template_frac: 0.25
+  n_fill:
+    weekday: 6
+    month: 4
+    year: 2
+    hue: 5
+    number: 2
+    plural: 20
+
+layer: 6
+
+data:
+  type: hf
+  name: HuggingFaceFW/fineweb-edu
+  config: sample-10BT
+  split: train
+  text_field: text
+  path: data/local_text
+  holdout_mod: 50
+
+cache:
+  n_tokens: 20000000
+  eval_tokens: 500000
+  shard_tokens: 2000000
+  ctx_len: 128
+  batch_size: 128
+  outlier_ratio: 10.0
+  eval_seqs: 128
+
+train:
+  total_dims: 16384
+  active_dims: 64
+  tokens: 50000000
+  batch_size: 4096
+  amp: bf16
+  gpu_buffer_tokens: 8000000
+  buffer_refresh_every: 200
+  lr: 0.0002
+  warmup_steps: 1000
+  decay_frac: 0.2
+  aux_coef: 0.03125
+  dead_steps: 2000
+  log_every: 100
+  grouplasso_lambda_init: 0.001
+  grouplasso_adapt: 0.01
+  calib_warmup: 500
+  antilock_pr: 1.25
+  antilock_max_moves: 256
+
+eval:
+  ce_batch_size: 32
+  max_units_greedy: 64
